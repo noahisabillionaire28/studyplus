@@ -6,10 +6,33 @@ Live preview: https://study-plus-ten.vercel.app
 
 ## 🚨 Fix first
 
-- [ ] **The contact form does not send anywhere.**
+- [ ] **The contact form is built but not yet connected.** The code is done; it still needs the Resend email and Google Sheet steps.
   - The page says "Message sent!", but the details are only written to a server log.
   - Every lead sent today is lost.
   - It needs email delivery before any traffic goes to the site. See section 3.
+
+---
+
+## 0. Question tracker (keep asking until answered)
+
+### Answered
+- [x] Selling point: owner-run academy with real teachers who care. Keep the current headline for now.
+- [x] Are all staff real teachers? **Yes**, per Philip.
+- [x] Service to focus on: **after-school** (recurring, most consistent). Philip still needs to confirm with real numbers.
+- [x] Resend: one agency account, one API key per client site.
+
+### Still open, asking in this order
+1. [ ] Which email address is your Resend account under? (for test leads)
+2. [ ] Philip's email for leads (after his domain is connected)
+3. [ ] Philip's domain name (on Squarespace)
+4. [ ] Is a live Squarespace website on that domain now?
+5. [ ] A typical after-school day (pickup, snacks, homework, activities). Waiting on the Instagram research.
+6. [ ] Which schools do the students come from, and is there school pickup? (Instagram research)
+7. [ ] Monthly after-school price and open spots (Philip)
+8. [ ] Summer or holiday camps? (Instagram research)
+9. [ ] Real teacher names, photos and bios for Teachers B–F (Philip)
+10. [ ] Real photos of the center (Philip or Instagram)
+11. [ ] The remaining questions in section 5, in order
 
 ---
 
@@ -30,7 +53,7 @@ Live preview: https://study-plus-ten.vercel.app
 
 ### Real content
 - [ ] Teachers B–F are placeholders. Get real names, photos, roles and bios, or remove the cards.
-- [ ] The rest of Yahya K.'s Yelp review (the full text).
+- [x] The rest of Yahya K.'s Yelp review (the full text).
 - [ ] Exact map coordinates for the address (right-click the pin in Google Maps).
 - [ ] The Google Business Profile link (and Facebook, if any).
 - [ ] Confirm every service, the grades served, the hours and the phone number are correct.

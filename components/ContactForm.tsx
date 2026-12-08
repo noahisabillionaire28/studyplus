@@ -65,7 +65,7 @@ export default function ContactForm() {
         <select name="grade" className={input} defaultValue="">
           <option value="" disabled>Select grade</option>
           {form.gradeOptions.map((g) => (
-            <option key={g} value={g}>{g === "K" ? "Kindergarten" : `Grade ${g}`}</option>
+            <option key={g} value={g}>{g}</option>
           ))}
         </select>
       </label>

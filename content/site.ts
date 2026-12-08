@@ -301,7 +301,7 @@ export const teachersPage = {
 };
 
 export const form = {
-  gradeOptions: ["K", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12"],
+  gradeOptions: ["Kindergarten", ...Array.from({ length: 12 }, (_, i) => `Grade ${i + 1}`)],
   success: "Thank you! We received your message and will call you within one business day.",
   error: `Something went wrong. Please call us at (714) 699-1050.`,
 };

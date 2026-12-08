@@ -37,7 +37,7 @@ export function ownerEmail(l: Lead) {
     ["Parent", l.parentName],
     ["Phone", l.phone, tel(l.phone)],
     ["Email", l.email, `mailto:${l.email}`],
-    ["Grade", l.grade ? (l.grade === "K" ? "Kindergarten" : `Grade ${l.grade}`) : "Not given"],
+    ["Grade", l.grade || "Not given"],
     ["Service", l.program || "Not given"],
   ];
   const table = rows

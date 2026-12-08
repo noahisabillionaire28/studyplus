@@ -65,8 +65,6 @@ export default function Reviews() {
     <section id="reviews" aria-labelledby="reviews-title" className="overflow-hidden bg-carolina py-14 text-white md:py-20">
       <div className="container-x text-center">
         <h2 id="reviews-title" className="text-3xl font-bold text-white md:text-4xl">What Families Say</h2>
-        <div className="sun-rule mx-auto" />
-        <p className="mx-auto mt-5 max-w-xl text-lg text-white">Real reviews from Study Plus families on Google and Yelp.</p>
       </div>
       <div className="marquee mt-10 md:mt-12">
         <div className="marquee-track">

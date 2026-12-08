@@ -54,8 +54,6 @@ export default function Home() {
       <section id="services" aria-labelledby="services-title" className="bg-tint">
         <div className="container-x py-14 md:py-20">
           <h2 id="services-title" className="text-center text-3xl font-bold md:text-4xl">Our Services</h2>
-          <div className="sun-rule mx-auto" />
-          <p className="mx-auto mt-5 max-w-2xl text-center text-lg">Study Plus is a K–12 academic center in Cypress, CA, taught by real teachers.</p>
           <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {services.map((s, i) => (
               <li key={s.id} id={s.id} className="rounded-xl bg-white p-6 shadow-sm">

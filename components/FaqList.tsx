@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { faq } from "@/content/site";
 
-const SHOWN = 5;
+const SHOWN = 3;
 
 function Item({ f }: { f: (typeof faq)[number] }) {
   return (

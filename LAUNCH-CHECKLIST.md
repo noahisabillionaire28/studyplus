@@ -46,9 +46,9 @@ Live preview: https://study-plus-ten.vercel.app
 - [ ] Decide who owns the Vercel account long-term: Philip, or you as his agency.
 
 ### Form and leads
-- [ ] Email Philip every time someone submits the form.
+- [x] Email Philip every time someone submits the form.
 - [ ] Send the parent an automatic "we got your request" email.
-- [ ] Add spam protection: a hidden honeypot field plus rate limiting. Add Cloudflare Turnstile only if spam gets through.
+- [x] Add spam protection: a hidden honeypot field plus rate limiting. Add Cloudflare Turnstile only if spam gets through.
 - [ ] Store every lead somewhere permanent (Google Sheet, Airtable or a CRM), so nothing is lost if an email fails.
 - [ ] Test it end to end from a phone and a laptop.
 
@@ -58,10 +58,10 @@ Live preview: https://study-plus-ten.vercel.app
 - [ ] Exact map coordinates for the address (right-click the pin in Google Maps).
 - [ ] The Google Business Profile link (and Facebook, if any).
 - [ ] Confirm every service, the grades served, the hours and the phone number are correct.
-- [ ] A social share image (`og.jpg`) for when the link is texted or posted.
+- [x] A social share image (`og.jpg`) for when the link is texted or posted.
 
 ### Legal
-- [ ] A privacy policy page. It's needed because the form collects parent and child information.
+- [x] A privacy policy page. It's needed because the form collects parent and child information.
 - [ ] Decide whether any photos show real students. If so, get written photo releases from the parents.
 
 ---
@@ -70,7 +70,7 @@ Live preview: https://study-plus-ten.vercel.app
 
 - [ ] **Google Business Profile:** claim or verify it, match the name, address, phone and hours exactly, add photos, link the site.
 - [ ] **Google Search Console:** verify the domain and submit the sitemap.
-- [ ] **Analytics:** turn on Vercel Analytics (free and privacy friendly) or GA4.
+- [~] **Analytics:** code added; still needs Enable in the Vercel dashboard (Analytics tab). turn on Vercel Analytics (free and privacy friendly) or GA4.
 - [ ] **Conversion tracking:** count form submissions and taps on the phone number.
 - [ ] **Bing Places:** list the business there too. ChatGPT search draws on Bing.
 - [ ] **Review engine:** a QR code or text link asking happy parents for Google reviews.

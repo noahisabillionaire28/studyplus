@@ -102,7 +102,7 @@ export default function MobileMenu() {
               className={`container-x pb-12 transition-all duration-500 ${open ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0"}`}
             >
               <div className="border-t border-white/10 pt-8">
-                <SocialIcons className="flex justify-center gap-6" />
+                <SocialIcons plain className="flex justify-center gap-8" />
               </div>
             </div>
           </div>,

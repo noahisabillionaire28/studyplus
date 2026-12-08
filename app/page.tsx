@@ -5,8 +5,9 @@ import HeroVideo from "@/components/HeroVideo";
 import ContactSection from "@/components/ContactSection";
 import JsonLd from "@/components/JsonLd";
 import Reviews from "@/components/Reviews";
+import FaqList from "@/components/FaqList";
 import { faqSchema, organizationSchema } from "./schema";
-import { faq, hero, seo, services, teachersTeaser } from "@/content/site";
+import { hero, seo, services, teachersTeaser } from "@/content/site";
 
 export const metadata: Metadata = {
   title: { absolute: seo.home.title },
@@ -83,17 +84,7 @@ export default function Home() {
       <section id="faq" aria-labelledby="faq-title">
         <div className="container-x py-16 md:py-24">
           <h2 id="faq-title" className="text-center text-3xl font-bold md:text-4xl">Questions Parents Ask</h2>
-          <div className="mx-auto mt-10 max-w-3xl divide-y md:mt-12 divide-black/10 border-y border-black/10">
-            {faq.map((f) => (
-              <details key={f.q} className="group">
-                <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4">
-                  <h3 className="font-sans text-lg font-semibold">{f.q}</h3>
-                  <span aria-hidden="true" className="faq-icon text-2xl text-brand transition-transform">+</span>
-                </summary>
-                <p className="pb-5 pr-8 text-ink/85">{f.a}</p>
-              </details>
-            ))}
-          </div>
+          <FaqList />
         </div>
       </section>
 

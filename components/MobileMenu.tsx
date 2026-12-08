@@ -53,11 +53,11 @@ export default function MobileMenu() {
             role="dialog"
             aria-modal="true"
             aria-label="Menu"
-            className={`fixed inset-0 z-[60] flex flex-col bg-carolina text-navy transition-[opacity,visibility] duration-300 md:hidden ${
+            className={`fixed inset-0 z-[60] flex flex-col bg-carolina text-white transition-[opacity,visibility] duration-300 md:hidden ${
               open ? "visible opacity-100" : "invisible opacity-0"
             }`}
           >
-            <div className="container-x flex h-16 items-center justify-between border-b border-navy/15">
+            <div className="container-x flex h-16 items-center justify-between border-b border-white/25">
               <Link href="/" onClick={close} className="flex items-center gap-2.5" aria-label="Study Plus home">
                 <Image src="/images/logo-mark.png" alt="Study Plus logo" width={121} height={121} className="h-10 w-10" />
                 <span className="font-serif text-xl font-semibold">Study Plus</span>
@@ -80,7 +80,7 @@ export default function MobileMenu() {
                   <li
                     key={item.href}
                     style={{ transitionDelay: open ? `${80 + i * 60}ms` : "0ms" }}
-                    className={`border-b border-navy/15 transition-all duration-500 ${
+                    className={`border-b border-white/25 transition-all duration-500 ${
                       open ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0"
                     }`}
                   >
@@ -101,7 +101,7 @@ export default function MobileMenu() {
               style={{ transitionDelay: open ? "380ms" : "0ms" }}
               className={`container-x pb-12 transition-all duration-500 ${open ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0"}`}
             >
-              <div className="border-t border-navy/15 pt-8">
+              <div className="border-t border-white/25 pt-8">
                 <SocialIcons plain className="flex justify-center gap-8" />
               </div>
             </div>

@@ -106,15 +106,17 @@ export const services: { id: string; title: string; image: ServiceImage; text: s
 ];
 
 // "More than homework": real activities from the Study Plus Instagram.
-export const extras: { icon: IconName; title: string; text: string; items: string[] }[] = [
+export const extras: { icon: IconName; image?: ServiceImage; title: string; text: string; items: string[] }[] = [
   {
     icon: "sun",
+    image: { src: "/images/activities/field-trips.png", width: 472, height: 376, alt: "Field trips illustration" },
     title: "Summer Field Trips",
     text: "Summer at Study Plus means getting out and exploring Southern California together.",
     items: ["Aquarium of the Pacific", "Discovery Cube", "Knott's Berry Farm", "Seal Beach", "Park days and scavenger hunts"],
   },
   {
     icon: "flask",
+    image: { src: "/images/activities/science.png", width: 636, height: 636, alt: "Science illustration" },
     title: "Hands-On Science",
     text: "Students learn science by building it, not just reading about it.",
     items: ["Bottle rocket launches", "Erupting volcanoes", "Physical and chemical change experiments"],

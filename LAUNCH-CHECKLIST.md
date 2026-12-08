@@ -96,6 +96,12 @@ Live preview: https://study-plus-ten.vercel.app
 
 ## 4. Upsell and growth (after launch)
 
+### Quick wins outside the site
+- [ ] **Google profile:** it shows no website. Once the domain is live, adding the link is the biggest free boost for local search.
+- [ ] **Address:** Google and Yelp leave off "#2." The listings should match the site exactly.
+
+### Paid add-ons
+
 - [ ] Online enrollment and payments (Stripe) for monthly tuition.
 - [ ] Booking a tour through a calendar (Cal.com or Calendly) instead of a callback.
 - [ ] An AI voice receptionist for missed calls and after-hours calls.

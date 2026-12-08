@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Icon from "./Icon";
 import { extras } from "@/content/site";
 
@@ -10,9 +11,13 @@ export default function Extras() {
         <ul className="mt-10 grid gap-5 md:mt-12 md:grid-cols-3 lg:gap-6">
           {extras.map((e) => (
             <li key={e.title} className="rounded-xl bg-white p-6 shadow-sm md:p-7">
-              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-sky-soft text-brand">
-                <Icon name={e.icon} className="h-6 w-6" />
-              </span>
+              {e.image ? (
+                <Image src={e.image.src} alt={e.image.alt} width={e.image.width} height={e.image.height} sizes="120px" className="h-14 w-auto" />
+              ) : (
+                <span className="flex h-14 w-14 items-center justify-center rounded-full bg-sky-soft text-brand">
+                  <Icon name={e.icon} className="h-7 w-7" />
+                </span>
+              )}
               <h3 className="mt-4 text-lg font-bold">{e.title}</h3>
               <p className="mt-2 text-ink/80">{e.text}</p>
               <ul className="mt-4 space-y-2 text-sm text-ink/85">

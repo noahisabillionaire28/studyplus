@@ -204,15 +204,26 @@ export const cta = {
 };
 
 // REPLACE: all teachers below are placeholders. Use real names, roles, and bios.
-export const teachers = [
+export type Teacher = {
+  name: string;
+  initials: string;
+  role: string;
+  bio: string;
+  photo?: string; // square image in /public, e.g. /images/teachers/name.jpg
+  education?: string;
+  subjects?: string;
+  grades?: string;
+  years?: number;
+};
+
+export const teachers: Teacher[] = [
   {
-    name: "Teacher Name A",
-    initials: "TA",
-    role: "Program Director",
-    subjects: "English, Writing",
-    grades: "K–12",
-    years: 15,
-    bio: "Credentialed English teacher who leads the Study Plus curriculum. Specializes in reading comprehension and essay writing.",
+    name: "Philip Kim",
+    initials: "PK",
+    role: "Owner",
+    photo: "/images/teachers/philip-kim.jpg",
+    education: "Cal State Long Beach",
+    bio: "Philip Juh-Won Kim is the owner of Study Plus. A second-generation Korean-American college graduate, he leads with faith, a positive outlook, and a heart for service, always looking to help students grow and keep moving toward progress.",
   },
   {
     name: "Teacher Name B",

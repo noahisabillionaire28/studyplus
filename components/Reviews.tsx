@@ -35,12 +35,12 @@ function Stars({ n }: { n: number }) {
 
 function Card({ r, i }: { r: (typeof reviews)[number]; i: number }) {
   return (
-    <figure className="flex h-full w-[18rem] flex-col rounded-2xl bg-white p-6 text-ink shadow-lg shadow-navy/15 sm:w-[24rem]">
+    <figure className="flex w-[18rem] flex-col rounded-2xl bg-white p-6 text-ink shadow-lg shadow-navy/15 sm:w-[24rem]">
       <div className="flex items-center justify-between">
         <Stars n={r.stars} />
         <SourceLogo source={r.source} />
       </div>
-      <blockquote className="mt-4 flex-1 text-base leading-relaxed text-ink/85">
+      <blockquote className="mt-4 text-base leading-relaxed text-ink/85">
         <p>“{r.text}”</p>
         {r.more && (
           <a href={business.yelp} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block text-sm font-semibold text-brand hover:underline">
@@ -69,7 +69,7 @@ export default function Reviews() {
       <div className="marquee mt-10 md:mt-12">
         <div className="marquee-track">
           {[0, 1].map((copy) => (
-            <ul key={copy} className="flex items-stretch" aria-hidden={copy === 1 || undefined}>
+            <ul key={copy} className="flex items-center" aria-hidden={copy === 1 || undefined}>
               {reviews.map((r, i) => (
                 <li key={r.name} className="pr-5 md:pr-6">
                   <Card r={r} i={i} />

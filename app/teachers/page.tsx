@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import BackHome from "@/components/BackHome";
 import CtaBand from "@/components/CtaBand";
 import JsonLd from "@/components/JsonLd";
 import { teachersSchema } from "../schema";
@@ -19,14 +20,8 @@ export default function TeachersPage() {
   return (
     <>
       {teachersSchema().map((s, i) => <JsonLd key={i} data={s} />)}
-      <div className="container-x py-12 md:py-20">
-        <nav aria-label="Breadcrumb" className="text-sm text-ink/70">
-          <ol className="flex gap-2">
-            <li><Link href="/" className="hover:text-brand">Home</Link></li>
-            <li aria-hidden="true">/</li>
-            <li aria-current="page">Our Teachers</li>
-          </ol>
-        </nav>
+      <div className="container-x pb-12 pt-8 md:pb-20">
+        <BackHome />
         <h1 className="mt-6 text-4xl font-bold leading-tight md:text-5xl">{teachersPage.h1}</h1>
         <div className="sun-rule" />
         <p className="mt-5 max-w-3xl text-lg">{teachersPage.intro}</p>

@@ -6,6 +6,7 @@ import ContactSection from "@/components/ContactSection";
 import JsonLd from "@/components/JsonLd";
 import Reviews from "@/components/Reviews";
 import FaqList from "@/components/FaqList";
+import Extras from "@/components/Extras";
 import { faqSchema, organizationSchema } from "./schema";
 import { hero, seo, services, teachersTeaser } from "@/content/site";
 
@@ -79,6 +80,8 @@ export default function Home() {
       </section>
 
       <Reviews />
+
+      <Extras />
 
       {/* FAQ */}
       <section id="faq" aria-labelledby="faq-title">

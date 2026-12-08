@@ -36,7 +36,7 @@ export const business = {
     "https://www.yelp.com/biz/study-plus-cypress",
   ] as string[],
   description:
-    "Study Plus is a K–12 academic center in Cypress, CA offering after-school homework help, English, Math, SAT/PSAT prep, private 1:1 and small group tutoring (online or in person), and private piano lessons, taught by real teachers.",
+    "Study Plus is a K–12 academic center and after-school program in Cypress, CA. Real teachers offer after-school homework help, private 1:1 and small group tutoring (online or in person), and kids piano lessons, plus summer field trips and hands-on science projects.",
   mission:
     "Study Plus provides high-quality education through a strong academic program, meaningful experiences, and a supportive community. We help students think critically, communicate clearly, and succeed in school and life.",
 };
@@ -52,12 +52,12 @@ export const seo = {
   home: {
     title: "Study Plus | After-School Program & Tutoring in Cypress, CA",
     description:
-      "Study Plus is a K–12 academic center in Cypress, CA. After-school homework help, English, Math, SAT/PSAT prep, 1:1 tutoring online or in person, and piano lessons. Call (714) 699-1050.",
+      "Study Plus is a K–12 after-school program and tutoring center in Cypress, CA. Homework help, 1:1 and small group tutoring online or in person, and kids piano lessons. Call (714) 699-1050.",
   },
   teachers: {
     title: "Meet Our Teachers | Study Plus Cypress, CA",
     description:
-      "Every Study Plus instructor is a real teacher. Meet the educators who teach K–12 tutoring, English, Math, and SAT/PSAT prep in Cypress, CA.",
+      "Every Study Plus instructor is a real teacher. Meet the owner and educators behind our K–12 after-school program, tutoring, and piano lessons in Cypress, CA.",
   },
   contact: {
     title: "Contact Study Plus | Schedule a Free Tour in Cypress, CA",
@@ -72,9 +72,9 @@ export const hero = {
   imageAlt: "Classroom at Study Plus in Cypress, CA where K–12 students learn with a teacher",
 };
 
-export type IconName = "home" | "book" | "laptop" | "piano";
+export type IconName = "home" | "book" | "laptop" | "piano" | "sun" | "flask" | "star";
 
-// The 4 services (from the Study Plus Instagram). Keep each `text` to one short, factual sentence.
+// The 4 services (from the Study Plus Instagram, Yelp and piano flyer). Only list what Study Plus actually offers.
 type ServiceImage = { src: string; width: number; height: number; alt: string };
 
 // Each service image keeps its own shape and colors (files in /public/images/services).
@@ -83,25 +83,47 @@ export const services: { id: string; title: string; image: ServiceImage; text: s
     id: "academic-center",
     title: "K–12 Academic Center",
     image: { src: "/images/services/k12.jpg", width: 867, height: 648, alt: "K–12 academic center" },
-    text: "After-school homework help, English, Math, and SAT/PSAT prep for K–12 students in Cypress.",
+    text: "A structured after-school program, Monday–Friday until 6:00 PM. Students finish homework with real teachers beside them, get one-on-one help the moment they're stuck, and stay on top of their classes.",
   },
   {
     id: "online",
     title: "Online & In-Person Options",
     image: { src: "/images/services/online.png", width: 550, height: 550, alt: "Computer screen icon for online learning" },
-    text: "Learn at our Cypress center or from home online, whichever fits your family's schedule.",
+    text: "Come to our Cypress center on Lincoln Ave or learn from home. The same teachers and the same personal attention, in whichever format fits your family's schedule.",
   },
   {
     id: "tutoring",
     title: "Private 1:1 & Small Group Tutoring",
     image: { src: "/images/services/one-on-one.png", width: 521, height: 383, alt: "One on One tutoring pencil logo" },
-    text: "Personal tutoring with a real teacher, one-on-one or in a small group, for any K–12 subject.",
+    text: "Focused help from a real teacher, one-on-one or in a small group. Teachers take the time to explain every step, especially in math, until the concept finally clicks.",
   },
   {
     id: "piano",
-    title: "Private Piano Lessons",
+    title: "Kids Piano Lessons",
     image: { src: "/images/services/piano.png", width: 912, height: 912, alt: "Piano keys icon" },
-    text: "Private piano lessons for all ages, from beginner to intermediate.",
+    text: "Private lessons with a piano teacher who has 20+ years of experience. Three 30-minute lessons a week, Monday–Thursday between 2:00 and 6:00 PM. Enrolled Study Plus students get a discount.",
+  },
+];
+
+// "More than homework": real activities from the Study Plus Instagram.
+export const extras: { icon: IconName; title: string; text: string; items: string[] }[] = [
+  {
+    icon: "sun",
+    title: "Summer Field Trips",
+    text: "Summer at Study Plus means getting out and exploring Southern California together.",
+    items: ["Aquarium of the Pacific", "Discovery Cube", "Knott's Berry Farm", "Seal Beach", "Park days and scavenger hunts"],
+  },
+  {
+    icon: "flask",
+    title: "Hands-On Science",
+    text: "Students learn science by building it, not just reading about it.",
+    items: ["Bottle rocket launches", "Erupting volcanoes", "Physical and chemical change experiments"],
+  },
+  {
+    icon: "star",
+    title: "Celebrations Together",
+    text: "We mark the year as a community, so kids feel at home here.",
+    items: ["Halloween", "Easter", "Veterans Day", "Holiday season"],
   },
 ];
 
@@ -155,7 +177,7 @@ export const areas = {
 export const faq = [
   {
     q: "What grades does Study Plus serve?",
-    a: "Study Plus serves students in grades K–12. We offer after-school homework help, English, Math, SAT/PSAT prep, and private tutoring for every grade level.",
+    a: "Study Plus serves students in grades K–12. We offer an after-school program with homework help, private and small group tutoring, and kids piano lessons.",
   },
   {
     q: "What are your hours?",
@@ -167,19 +189,19 @@ export const faq = [
   },
   {
     q: "Do you offer private tutoring?",
-    a: "Yes, Study Plus offers private 1:1 and small group tutoring for K–12 students. Sessions are taught by real teachers and cover homework help, English, Math, and test prep.",
+    a: "Yes, Study Plus offers private 1:1 and small group tutoring for K–12 students. Sessions are taught by real teachers, online or in person, and cover homework help and the subjects your child needs most, including math.",
   },
   {
     q: "Do you offer online tutoring?",
     a: "Yes, Study Plus offers both online and in-person tutoring. Students can learn at our Cypress center or from home.",
   },
   {
-    q: "Do you offer SAT and PSAT prep?",
-    a: "Yes, Study Plus offers SAT and PSAT prep. Students learn the digital test format, practice with timed tests, and follow a plan built around their target score.",
+    q: "Do you offer piano lessons?",
+    a: "Yes, Study Plus offers private kids piano lessons in Cypress, CA. Students take three 30-minute lessons a week, Monday–Thursday between 2:00 and 6:00 PM, with a teacher who has 20+ years of experience. Enrolled Study Plus students get a discount.",
   },
   {
-    q: "Do you offer piano lessons?",
-    a: "Yes, Study Plus offers private piano lessons in Cypress, CA for all ages. Lessons are available for beginner to intermediate students.",
+    q: "Do you have summer activities?",
+    a: "Yes, Study Plus students go on summer field trips, including the Aquarium of the Pacific, Discovery Cube, Knott's Berry Farm, Seal Beach, and local park days. During the year, students also do hands-on science projects like bottle rockets and volcanoes.",
   },
   {
     q: "Who are the teachers?",
@@ -191,7 +213,7 @@ export const faq = [
   },
   {
     q: "How do I enroll or schedule a tour?",
-    a: "Call Study Plus at (714) 699-1050 or send the contact form to schedule a free tour. During the visit, your child can take a free assessment and we will recommend a learning plan.",
+    a: "Call Study Plus at (714) 699-1050 or send the contact form to schedule a free tour. During the visit, you can see the center, meet the teachers, and ask any questions.",
   },
 ];
 
@@ -234,11 +256,11 @@ export const teachers: Teacher[] = [
   {
     name: "Teacher Name C",
     initials: "TC",
-    role: "SAT & PSAT Instructor",
-    subjects: "SAT, PSAT, Reading",
-    grades: "8–12",
+    role: "Reading & Writing Teacher",
+    subjects: "Reading, Writing",
+    grades: "3–8",
     years: 10,
-    bio: "Test-prep specialist who helps students build strategy and confidence for the digital SAT and PSAT.",
+    bio: "Reading and writing teacher who helps students understand what they read and put their ideas clearly on paper.",
   },
   {
     name: "Teacher Name D",
@@ -253,7 +275,7 @@ export const teachers: Teacher[] = [
     name: "Teacher Name E",
     initials: "TE",
     role: "Middle School Teacher",
-    subjects: "English, Math",
+    subjects: "Reading, Math",
     grades: "6–8",
     years: 8,
     bio: "Middle school teacher who helps students build study habits, stay organized, and keep up with harder classes.",
@@ -263,16 +285,16 @@ export const teachers: Teacher[] = [
     initials: "TF",
     role: "Piano Teacher",
     subjects: "Piano",
-    grades: "All ages",
-    years: 7,
-    bio: "Piano teacher who gives private lessons to beginner and intermediate students of all ages.",
+    grades: "Kids",
+    years: 20,
+    bio: "Piano teacher with 20+ years of experience who gives private piano lessons to kids at Study Plus.",
   },
 ];
 
 export const teachersPage = {
   h1: "Meet Our Teachers",
   intro:
-    "Real classroom teachers helping K–12 students in Cypress, CA with English, Math, SAT/PSAT prep, and piano.",
+    "Real teachers behind our K–12 after-school program, tutoring, and kids piano lessons in Cypress, CA.",
 };
 
 export const form = {

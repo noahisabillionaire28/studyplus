@@ -31,6 +31,7 @@ ${faq.map((f) => `### ${f.q}\n${f.a}`).join("\n\n")}
 ## Pages
 - [Home](${siteUrl}/): services, FAQ, and contact
 - [Services](${siteUrl}/#services)
+- [Activities: summer field trips and science](${siteUrl}/#activities)
 - [Our Teachers](${siteUrl}/teachers)
 - [FAQ](${siteUrl}/#faq)
 - [Contact and directions](${siteUrl}/contact)

@@ -34,8 +34,8 @@ export function organizationSchema() {
     ],
     areaServed: areas.cities.map((c) => ({ "@type": "City", name: `${c}, CA` })),
     knowsAbout: [
-      "After-school program", "Homework help", "English tutoring", "Math tutoring",
-      "SAT prep", "PSAT prep", "Private tutoring", "Online tutoring", "Piano lessons",
+      "After-school program", "Homework help", "Math tutoring", "Private tutoring",
+      "Small group tutoring", "Online tutoring", "Piano lessons", "Summer field trips",
     ],
     hasOfferCatalog: {
       "@type": "OfferCatalog",

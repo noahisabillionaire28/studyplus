@@ -1,0 +1,88 @@
+import { business, faq, programs, areas, siteUrl, teachers } from "@/content/site";
+
+export const orgId = `${siteUrl}/#organization`;
+
+export function organizationSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": ["EducationalOrganization", "LocalBusiness"],
+    "@id": orgId,
+    name: business.name,
+    description: business.description,
+    url: `${siteUrl}/`,
+    telephone: business.phoneE164,
+    image: `${siteUrl}/opengraph-image`,
+    priceRange: "$$",
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: business.streetAddress,
+      addressLocality: business.city,
+      addressRegion: business.state,
+      postalCode: business.zip,
+      addressCountry: "US",
+    },
+    geo: { "@type": "GeoCoordinates", ...business.geo },
+    hasMap: business.mapLink,
+    openingHoursSpecification: [
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        opens: "08:00",
+        closes: "18:00",
+      },
+    ],
+    areaServed: areas.cities.map((c) => ({ "@type": "City", name: `${c}, CA` })),
+    knowsAbout: programs.map((p) => p.title),
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: "Study Plus Programs",
+      itemListElement: programs.map((p) => ({
+        "@type": "Offer",
+        itemOffered: {
+          "@type": "Service",
+          name: p.title,
+          description: p.detail,
+          url: `${siteUrl}/#${p.id}`,
+          provider: { "@id": orgId },
+        },
+      })),
+    },
+    sameAs: business.sameAs,
+  };
+}
+
+export function faqSchema() {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+}
+
+export function teachersSchema() {
+  return [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: `${siteUrl}/` },
+        { "@type": "ListItem", position: 2, name: "Our Teachers", item: `${siteUrl}/teachers` },
+      ],
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": teachers.map((t) => ({
+        "@type": "Person",
+        name: t.name,
+        jobTitle: t.role,
+        description: t.bio,
+        knowsAbout: t.subjects.split(",").map((s) => s.trim()),
+        worksFor: { "@type": ["EducationalOrganization", "LocalBusiness"], "@id": orgId, name: business.name },
+      })),
+    },
+  ];
+}

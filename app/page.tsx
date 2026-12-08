@@ -20,10 +20,10 @@ export const metadata: Metadata = {
 // Hero still frames (shown instantly, before the video loads): a tall crop for
 // phones and a wide frame for larger screens, both matching their video file.
 const { props: { srcSet: posterDesktop } } = getImageProps({
-  src: "/video/hero3-poster.jpg", alt: "", width: 2560, height: 1400, sizes: "100vw", quality: 85,
+  src: "/video/hero-poster.jpg", alt: "", width: 2000, height: 1094, sizes: "100vw", quality: 85,
 });
 const { props: posterMobile } = getImageProps({
-  src: "/video/hero3-poster-mobile.jpg", alt: "", width: 864, height: 1556, sizes: "100vw", quality: 85,
+  src: "/video/hero-poster-mobile.jpg", alt: "", width: 608, height: 1094, sizes: "100vw", quality: 85,
 });
 
 export default function Home() {

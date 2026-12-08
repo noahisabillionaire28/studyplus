@@ -26,13 +26,14 @@ Live preview: https://study-plus-ten.vercel.app
 2. [ ] Philip's email for leads (after his domain is connected)
 3. [ ] Philip's domain name (on Squarespace)
 4. [ ] Is a live Squarespace website on that domain now?
-5. [ ] A typical after-school day (pickup, snacks, homework, activities). Waiting on the Instagram research.
-6. [ ] Which schools do the students come from, and is there school pickup? (Instagram research)
+5. [ ] A typical after-school day: **not found online**, so ask Philip
+6. [ ] Schools and school pickup: **not found online**, so ask Philip
 7. [ ] Monthly after-school price and open spots (Philip)
-8. [ ] Summer or holiday camps? (Instagram research)
+8. [~] Summer: field trips are posted (Aquarium, Discovery Cube, Knott's, park days). Ask Philip whether there's a summer program with a price.
 9. [ ] Real teacher names, photos and bios for Teachers B–F (Philip)
-10. [ ] Real photos of the center (Philip or Instagram)
-11. [ ] Everything in PHILIP-QUESTIONS.md
+10. [~] Photos: candidates on Instagram (piano room, trips, science lab). Need originals from Philip, plus parent OK for any kids' faces.
+11. [ ] Everything in PHILIP-QUESTIONS.md (including the new "conflicts" section)
+12. [ ] Did the test lead email arrive at Noah@lucrosai.com?
 
 ---
 

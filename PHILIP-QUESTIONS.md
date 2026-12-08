@@ -16,6 +16,15 @@ Ask in this order. The first part covers what we need to launch.
 9. How many students do you have now, and how many open spots?
 10. Do you run summer or holiday camps? When?
 
+## Fix conflicts found online (Instagram, Yelp, Google)
+11a. **Grades:** Instagram says K–12, Yelp says K–8. Which is right? (The site says K–12.)
+11b. **SAT/PSAT prep:** do you actually offer it? It's on the site, but nothing online mentions it.
+11c. **Piano:** the flyer says $200 a month, three 30-minute lessons a week, Mon–Thu 2–6 PM, 20+ years' experience, and a discount for enrolled students. Still accurate? Can we put it on the site? Who's the piano teacher?
+11d. **Summer:** you post field trips (Aquarium, Discovery Cube, Knott's). Is there a summer program with its own price and dates?
+11e. **Free time:** two Google reviews say kids "only play games." What's the real balance of homework and free time? (So the site can show a clear daily structure.)
+11f. **Staff:** who is "Sam teacher"? How many teachers are there on a normal day?
+11g. **Listings:** can we claim and fix your Google profile? (It has no website, and the address is missing "#2".)
+
 ## What makes you different
 11. Why should a parent pick Study Plus over Kumon, Mathnasium or another center nearby?
 12. Any real results to share? (Grade jumps, test scores, acceptances, with permission.)

@@ -7,7 +7,6 @@ export default function ContactSection({ heading: Heading = "h2", title, classNa
     <div className={`container-x grid gap-10 py-14 md:py-20 lg:grid-cols-2 ${className}`}>
       <div>
         <Heading id="contact-title" className="text-3xl font-bold md:text-4xl">{title}</Heading>
-        <div className="sun-rule" />
         <ul className="mt-8 space-y-4 text-lg">
           <li className="flex gap-3">
             <Icon name="pin" className="mt-1 h-6 w-6 shrink-0 text-brand" />

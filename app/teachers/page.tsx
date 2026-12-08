@@ -19,14 +19,13 @@ export default function TeachersPage() {
   return (
     <>
       {teachersSchema().map((s, i) => <JsonLd key={i} data={s} />)}
-      <div className="container-x pb-12 pt-8 md:pb-20">
+      <div className="container-x pb-16 pt-8 md:pb-24">
         <BackHome />
         <h1 className="mt-6 text-4xl font-bold leading-tight md:text-5xl">{teachersPage.h1}</h1>
-        <div className="sun-rule" />
-        <p className="mt-5 max-w-3xl text-lg">{teachersPage.intro}</p>
+        <p className="mt-4 max-w-2xl text-lg text-ink/80">{teachersPage.intro}</p>
 
         <h2 className="sr-only">Our teaching team</h2>
-        <ul className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="mt-10 grid gap-6 md:mt-12 sm:grid-cols-2 lg:grid-cols-3">
           {teachers.map((t, i) => (
             <li key={t.name} className="flex flex-col rounded-xl border border-black/10 bg-white p-6 shadow-sm">
               <span aria-hidden="true" className={`flex h-20 w-20 items-center justify-center rounded-full font-serif text-2xl font-bold text-navy ${tiles[i % 4]}`}>

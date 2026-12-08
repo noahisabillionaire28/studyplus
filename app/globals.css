@@ -54,10 +54,6 @@ html {
 @utility eyebrow {
   @apply text-sm font-semibold uppercase tracking-widest text-brand;
 }
-@utility sun-rule {
-  @apply mt-4 h-1 w-14 rounded bg-sun;
-}
-
 details > summary::-webkit-details-marker { display: none; }
 details[open] .faq-icon { transform: rotate(45deg); }
 

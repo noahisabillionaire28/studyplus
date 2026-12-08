@@ -3,10 +3,9 @@ import { cta } from "@/content/site";
 export default function CtaBand() {
   return (
     <section className="bg-brand text-white" aria-labelledby="cta-title">
-      <div className="container-x py-16 text-center md:py-20">
+      <div className="container-x py-16 text-center md:py-24">
         <h2 id="cta-title" className="text-3xl font-bold text-white md:text-4xl">{cta.title}</h2>
-        <div className="mx-auto mt-4 h-1 w-14 rounded bg-sun" />
-        <p className="mx-auto mt-5 max-w-xl text-lg text-white">{cta.text}</p>
+        <p className="mx-auto mt-4 max-w-xl text-lg text-white">{cta.text}</p>
         <div className="mt-8">
           <a href="/contact" className="btn-white">Schedule a Free Tour</a>
         </div>

@@ -44,17 +44,17 @@ export default function Home() {
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-b from-[#1b5a87]/55 via-[#2f7fb8]/25 to-[#1b5a87]/65" />
         <div className="container-x py-12 text-center text-white [text-shadow:0_2px_12px_rgb(12_47_74/0.55)]">
           <h1 className="hero-title mx-auto font-bold leading-[1.1] text-balance text-white">{hero.h1}</h1>
-          <div className="sun-rule mx-auto" />
-          <p className="mx-auto mt-6 max-w-xl text-lg text-balance text-white md:text-xl">{hero.sub}</p>
-          <Link href="/contact" className="btn-white mt-9 px-8 [text-shadow:none]">{hero.cta}</Link>
+          <Link href="/contact" className="btn mt-8 bg-carolina px-8 text-white shadow-lg shadow-navy/20 [text-shadow:none] hover:bg-[#3f8fc7] focus-visible:outline-white md:mt-10">
+            {hero.cta}
+          </Link>
         </div>
       </section>
 
       {/* Services */}
       <section id="services" aria-labelledby="services-title" className="bg-tint">
-        <div className="container-x py-14 md:py-20">
+        <div className="container-x py-16 md:py-24">
           <h2 id="services-title" className="text-center text-3xl font-bold md:text-4xl">Our Services</h2>
-          <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <ul className="mt-10 grid gap-5 sm:grid-cols-2 md:mt-12 lg:grid-cols-4 lg:gap-6">
             {services.map((s, i) => (
               <li key={s.id} id={s.id} className="rounded-xl bg-white p-6 shadow-sm">
                 <Image
@@ -70,9 +70,9 @@ export default function Home() {
               </li>
             ))}
           </ul>
-          <p className="mt-10 text-center">
+          <p className="mt-10 text-center text-ink/80 md:mt-12">
             {teachersTeaser}{" "}
-            <Link href="/teachers" className="font-semibold text-brand hover:underline">Meet our teachers →</Link>
+            <Link href="/teachers" className="whitespace-nowrap font-semibold text-brand hover:underline">Meet our teachers →</Link>
           </p>
         </div>
       </section>
@@ -81,9 +81,9 @@ export default function Home() {
 
       {/* FAQ */}
       <section id="faq" aria-labelledby="faq-title">
-        <div className="container-x py-14 md:py-20">
+        <div className="container-x py-16 md:py-24">
           <h2 id="faq-title" className="text-center text-3xl font-bold md:text-4xl">Questions Parents Ask</h2>
-          <div className="mx-auto mt-10 max-w-3xl divide-y divide-black/10 border-y border-black/10">
+          <div className="mx-auto mt-10 max-w-3xl divide-y md:mt-12 divide-black/10 border-y border-black/10">
             {faq.map((f) => (
               <details key={f.q} className="group">
                 <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 py-4">

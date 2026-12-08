@@ -6,7 +6,7 @@ import { business, nav } from "@/content/site";
 export default function Footer() {
   return (
     <footer className="bg-carolina text-white">
-      <div className="container-x grid gap-10 py-14 md:grid-cols-3">
+      <div className="container-x grid gap-10 py-14 md:grid-cols-3 md:py-16">
         <div>
           <span className="inline-block rounded-xl bg-white p-3">
             <Image src="/images/study-plus-logo.png" alt="Study Plus logo" width={139} height={175} className="h-24 w-auto" />
@@ -21,7 +21,7 @@ export default function Footer() {
           <p>
             <a href={business.phoneHref} className="underline-offset-4 hover:underline">{business.phone}</a>
           </p>
-          <p>{business.hours}</p>
+          <p>{business.hours.split(", ").map((h, i) => <span key={i} className="block">{h}{i === 0 ? "," : ""}</span>)}</p>
         </address>
         <nav aria-label="Footer">
           <ul className="grid gap-1 text-sm">

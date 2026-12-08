@@ -35,7 +35,7 @@ function Stars({ n }: { n: number }) {
 
 function Card({ r, i }: { r: (typeof reviews)[number]; i: number }) {
   return (
-    <figure className="flex h-full w-[18rem] flex-col rounded-2xl bg-white p-6 text-ink shadow-lg shadow-navy/15 sm:w-[22rem]">
+    <figure className="flex h-full w-[18rem] flex-col rounded-2xl bg-white p-6 text-ink shadow-lg shadow-navy/15 sm:w-[24rem]">
       <div className="flex items-center justify-between">
         <Stars n={r.stars} />
         <SourceLogo source={r.source} />
@@ -62,7 +62,7 @@ function Card({ r, i }: { r: (typeof reviews)[number]; i: number }) {
 // The second copy is hidden from screen readers. Hover or focus pauses it.
 export default function Reviews() {
   return (
-    <section id="reviews" aria-labelledby="reviews-title" className="overflow-hidden bg-carolina py-14 text-white md:py-20">
+    <section id="reviews" aria-labelledby="reviews-title" className="overflow-hidden bg-carolina py-16 text-white md:py-24">
       <div className="container-x text-center">
         <h2 id="reviews-title" className="text-3xl font-bold text-white md:text-4xl">What Families Say</h2>
       </div>

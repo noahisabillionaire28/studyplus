@@ -68,7 +68,6 @@ export const seo = {
 
 export const hero = {
   h1: "After-School Program & Tutoring in Cypress, CA",
-  sub: "K–12 tutoring taught by real teachers. In person or online.",
   cta: "Schedule a Free Tour",
   imageAlt: "Classroom at Study Plus in Cypress, CA where K–12 students learn with a teacher",
 };
@@ -106,7 +105,7 @@ export const services: { id: string; title: string; image: ServiceImage; text: s
   },
 ];
 
-export const teachersTeaser = "Every Study Plus instructor is a real teacher with classroom experience.";
+export const teachersTeaser = "Every instructor is a real teacher.";
 
 // Real reviews copied word-for-word from Google and Yelp. Do not edit the names, stars, or text.
 // `more: true` means the review is cut off here; the card links to the full review.
@@ -263,9 +262,9 @@ export const teachers = [
 ];
 
 export const teachersPage = {
-  h1: "Meet Our Teachers — Study Plus Cypress",
+  h1: "Meet Our Teachers",
   intro:
-    "Every instructor at Study Plus is a real teacher. Our team brings classroom experience in English, Math, and SAT/PSAT prep to K–12 students in Cypress, CA, so your child learns from educators who know how school works.",
+    "Real classroom teachers helping K–12 students in Cypress, CA with English, Math, SAT/PSAT prep, and piano.",
 };
 
 export const form = {

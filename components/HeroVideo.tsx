@@ -29,7 +29,7 @@ export default function HeroVideo() {
     const load = () => {
       const size = window.innerWidth < 768 ? "-720" : "";
       const type = v.canPlayType('video/webm; codecs="vp9"') ? "webm" : "mp4";
-      v.src = `/video/hero${size}.${type}`;
+      v.src = `/video/hero2${size}.${type}`;
       v.addEventListener("canplay", () => v.classList.remove("opacity-0"), { once: true });
       play();
     };

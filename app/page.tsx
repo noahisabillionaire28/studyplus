@@ -29,7 +29,7 @@ export default function Home() {
       <section className="hero-screen relative isolate flex items-center overflow-hidden bg-navy">
         {/* Still frame: shows instantly and stays as the fallback if a phone blocks autoplay */}
         <Image
-          src="/video/hero-poster.jpg"
+          src="/video/hero2-poster.jpg"
           alt=""
           fill
           priority

@@ -22,7 +22,7 @@ export default function HeaderShell({ children }: { children: React.ReactNode })
       className={`sticky top-0 z-50 transition-colors duration-300 ${
         solid
           ? "border-b border-white/20 bg-carolina/95 text-white shadow-sm backdrop-blur"
-          : "border-b border-white/15 bg-transparent text-white"
+          : "border-b border-transparent bg-transparent text-white"
       }`}
     >
       {children}

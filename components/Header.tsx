@@ -1,11 +1,12 @@
 import Image from "next/image";
 import Link from "next/link";
 import { nav } from "@/content/site";
+import HeaderShell from "./HeaderShell";
 
 export default function Header() {
   return (
-    <header className="sticky top-0 z-50 border-b border-black/5 bg-white/95 backdrop-blur">
-      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:bg-white focus:p-2">
+    <HeaderShell>
+      <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:bg-white focus:p-2 focus:text-navy">
         Skip to content
       </a>
       <div className="container-x flex h-16 items-center justify-between gap-4 md:h-20">
@@ -18,13 +19,13 @@ export default function Header() {
             priority
             className="h-10 w-10 md:h-12 md:w-12"
           />
-          <span className="font-serif text-xl font-semibold text-navy md:text-2xl">Study Plus</span>
+          <span className="font-serif text-xl font-semibold text-white md:text-2xl">Study Plus</span>
         </Link>
         <nav aria-label="Main" className="hidden md:block">
           <ul className="flex items-center gap-8 text-[15px] font-medium">
             {nav.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className="py-2 hover:text-brand">
+                <Link href={item.href} className="py-2 hover:text-sun">
                   {item.label}
                 </Link>
               </li>
@@ -35,17 +36,17 @@ export default function Header() {
           Contact Us
         </Link>
       </div>
-      <nav aria-label="Mobile" className="border-t border-black/5 md:hidden">
+      <nav aria-label="Mobile" className="border-t border-white/15 md:hidden">
         <ul className="container-x flex justify-between text-sm font-medium">
           {nav.map((item) => (
             <li key={item.href}>
-              <Link href={item.href} className="block py-3 hover:text-brand">
+              <Link href={item.href} className="block py-3 hover:text-sun">
                 {item.label}
               </Link>
             </li>
           ))}
         </ul>
       </nav>
-    </header>
+    </HeaderShell>
   );
 }

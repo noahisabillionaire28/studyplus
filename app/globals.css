@@ -63,14 +63,14 @@ details[open] .faq-icon { transform: rotate(45deg); }
 }
 
 /* Hero fills the screen below the sticky header (mobile header has a second nav row). */
+/* Home hero slides up under the see-through header and fills the whole screen. */
 .hero-screen {
-  min-height: calc(100svh - 6.75rem);
-  background:
-    radial-gradient(40rem 22rem at 12% 18%, rgb(94 188 222 / 0.10), transparent 70%),
-    radial-gradient(36rem 20rem at 88% 82%, rgb(252 211 105 / 0.14), transparent 70%);
+  min-height: 100svh;
+  margin-top: -6.75rem;
+  padding-top: 6.75rem;
 }
 @media (min-width: 768px) {
-  .hero-screen { min-height: calc(100svh - 5rem); }
+  .hero-screen { margin-top: -5rem; padding-top: 5rem; }
 }
 .hero-title {
   font-size: clamp(1.9rem, 7.6vw, 3rem);

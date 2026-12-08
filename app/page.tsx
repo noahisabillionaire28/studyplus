@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
+import HeroVideo from "@/components/HeroVideo";
 import Icon from "@/components/Icon";
 import ContactSection from "@/components/ContactSection";
 import JsonLd from "@/components/JsonLd";
@@ -23,13 +25,26 @@ export default function Home() {
       <JsonLd data={organizationSchema()} />
       <JsonLd data={faqSchema()} />
 
-      {/* Hero: fills the first screen so the next section stays below the fold */}
-      <section className="hero-screen flex items-center">
-        <div className="container-x py-12 text-center">
-          <h1 className="hero-title mx-auto font-bold leading-[1.1] text-balance">{hero.h1}</h1>
+      {/* Hero: full-screen looping video behind the headline */}
+      <section className="hero-screen relative isolate flex items-center overflow-hidden bg-navy">
+        {/* Still frame: shows instantly and stays as the fallback if a phone blocks autoplay */}
+        <Image
+          src="/video/hero-poster.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="-z-20 object-cover"
+        />
+        <div className="absolute inset-0 -z-10">
+          <HeroVideo />
+        </div>
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-b from-navy/75 via-navy/60 to-navy/80" />
+        <div className="container-x py-12 text-center text-white">
+          <h1 className="hero-title mx-auto font-bold leading-[1.1] text-balance text-white">{hero.h1}</h1>
           <div className="sun-rule mx-auto" />
-          <p className="mx-auto mt-6 max-w-xl text-lg text-balance text-ink/85 md:text-xl">{hero.sub}</p>
-          <Link href="/contact" className="btn-primary mt-9 px-8">{hero.cta}</Link>
+          <p className="mx-auto mt-6 max-w-xl text-lg text-balance text-white md:text-xl">{hero.sub}</p>
+          <Link href="/contact" className="btn-white mt-9 px-8">{hero.cta}</Link>
         </div>
       </section>
 

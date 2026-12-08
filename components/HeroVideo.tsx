@@ -28,18 +28,37 @@ export default function HeroVideo() {
     // frame appear instantly. Phones get a smaller file.
     const load = () => {
       const size = window.innerWidth < 768 ? "-720" : "";
-      const type = v.canPlayType('video/webm; codecs="vp9"') ? "webm" : "mp4";
-      v.src = `/video/hero2${size}.${type}`;
+      // MP4 (H.264) only: it loops reliably on iPhone, where WebM can stall.
+      v.src = `/video/hero2${size}.mp4`;
       v.addEventListener("canplay", () => v.classList.remove("opacity-0"), { once: true });
       play();
     };
     if (document.readyState === "complete") load();
     else window.addEventListener("load", load, { once: true });
 
+    // Loop by hand just before the end, instead of trusting the browser's loop,
+    // which some phones stop after a couple of plays. The clip loops seamlessly.
+    const onTime = () => {
+      if (v.duration && v.duration - v.currentTime < 0.25) v.currentTime = 0;
+    };
+    const restart = () => {
+      v.currentTime = 0;
+      play();
+    };
+    // Safety net: once a second, restart the video if anything paused or froze it.
+    let last = -1;
+    const watchdog = window.setInterval(() => {
+      if (document.hidden || !v.src || v.readyState < 2) return;
+      if (v.paused || v.ended) restart();
+      else if (v.currentTime === last) v.currentTime = Math.max(0, v.currentTime - 0.1);
+      last = v.currentTime;
+    }, 1000);
+
     const onPause = () => setTimeout(play, 150);
+    v.addEventListener("timeupdate", onTime);
     v.addEventListener("pause", onPause);
     v.addEventListener("stalled", play);
-    v.addEventListener("ended", play);
+    v.addEventListener("ended", restart);
     document.addEventListener("visibilitychange", play);
     window.addEventListener("pageshow", play);
     window.addEventListener("focus", play);
@@ -49,7 +68,9 @@ export default function HeroVideo() {
     return () => {
       v.removeEventListener("pause", onPause);
       v.removeEventListener("stalled", play);
-      v.removeEventListener("ended", play);
+      v.removeEventListener("ended", restart);
+      v.removeEventListener("timeupdate", onTime);
+      window.clearInterval(watchdog);
       document.removeEventListener("visibilitychange", play);
       window.removeEventListener("pageshow", play);
       window.removeEventListener("focus", play);

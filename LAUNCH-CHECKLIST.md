@@ -6,7 +6,7 @@ Live preview: https://study-plus-ten.vercel.app
 
 ## 🚨 Fix first
 
-- [ ] **The contact form is built but not yet connected.** The code is done; it still needs the Resend email and Google Sheet steps.
+- [x] **Contact form connected.** Branded email (Resend) and Google Sheet both tested and working. Still to do: Philip's domain in Resend, then switch the lead email to Philip.
   - The page says "Message sent!", but the details are only written to a server log.
   - Every lead sent today is lost.
   - It needs email delivery before any traffic goes to the site. See section 3.
@@ -49,7 +49,7 @@ Live preview: https://study-plus-ten.vercel.app
 - [x] Email Philip every time someone submits the form.
 - [ ] Send the parent an automatic "we got your request" email.
 - [x] Add spam protection: a hidden honeypot field plus rate limiting. Add Cloudflare Turnstile only if spam gets through.
-- [ ] Store every lead somewhere permanent (Google Sheet, Airtable or a CRM), so nothing is lost if an email fails.
+- [x] Store every lead somewhere permanent (Google Sheet, Airtable or a CRM), so nothing is lost if an email fails.
 - [ ] Test it end to end from a phone and a laptop.
 
 ### Real content

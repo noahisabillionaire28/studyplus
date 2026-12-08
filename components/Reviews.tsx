@@ -14,20 +14,14 @@ function Stars({ n }: { n: number }) {
   );
 }
 
-// Short quotes get bigger serif type so every card looks full at equal height.
-const quoteSize = (t: string) =>
-  t.length < 40 ? "font-serif text-2xl leading-snug text-ink" :
-  t.length < 100 ? "font-serif text-xl leading-snug text-ink" :
-  "text-[0.95rem] leading-relaxed text-ink/85";
-
 function Card({ r, i }: { r: (typeof reviews)[number]; i: number }) {
   return (
-    <figure className="flex h-full w-[18rem] flex-col rounded-2xl bg-white p-6 text-ink shadow-lg sm:w-[22rem]">
+    <figure className="flex h-full w-[18rem] flex-col rounded-2xl bg-white p-6 text-ink shadow-md shadow-brand/10 sm:w-[22rem]">
       <div className="flex items-center justify-between">
         <Stars n={r.stars} />
         <span className="rounded-full bg-tint px-2.5 py-1 text-xs font-semibold text-brand">{r.source}</span>
       </div>
-      <blockquote className={`mt-4 flex-1 ${quoteSize(r.text)}`}>
+      <blockquote className="mt-4 flex-1 text-base leading-relaxed text-ink/85">
         <p>“{r.text}”</p>
         {r.more && (
           <a href={business.yelp} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block text-sm font-semibold text-brand hover:underline">
@@ -49,11 +43,11 @@ function Card({ r, i }: { r: (typeof reviews)[number]; i: number }) {
 // The second copy is hidden from screen readers. Hover or focus pauses it.
 export default function Reviews() {
   return (
-    <section id="reviews" aria-labelledby="reviews-title" className="overflow-hidden bg-navy py-14 text-white md:py-20">
+    <section id="reviews" aria-labelledby="reviews-title" className="overflow-hidden bg-sky-soft py-14 md:py-20">
       <div className="container-x text-center">
-        <h2 id="reviews-title" className="text-3xl font-bold text-white md:text-4xl">What Families Say</h2>
+        <h2 id="reviews-title" className="text-3xl font-bold md:text-4xl">What Families Say</h2>
         <div className="sun-rule mx-auto" />
-        <p className="mx-auto mt-5 max-w-xl text-lg text-white/85">Real reviews from Study Plus families on Google and Yelp.</p>
+        <p className="mx-auto mt-5 max-w-xl text-lg text-ink/80">Real reviews from Study Plus families on Google and Yelp.</p>
       </div>
       <div className="marquee mt-10 md:mt-12">
         <div className="marquee-track">

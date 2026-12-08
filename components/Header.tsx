@@ -33,7 +33,7 @@ export default function Header() {
             ))}
           </ul>
         </nav>
-        <Link href="/contact" className="btn-primary hidden min-h-11 px-5 py-2 md:inline-flex">
+        <Link href="/contact" className="btn-white hidden min-h-11 px-5 py-2 md:inline-flex">
           Contact Us
         </Link>
         <MobileMenu />

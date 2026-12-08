@@ -53,11 +53,11 @@ export default function MobileMenu() {
             role="dialog"
             aria-modal="true"
             aria-label="Menu"
-            className={`fixed inset-0 z-[60] flex flex-col bg-navy text-white transition-[opacity,visibility] duration-300 md:hidden ${
+            className={`fixed inset-0 z-[60] flex flex-col bg-brand text-white transition-[opacity,visibility] duration-300 md:hidden ${
               open ? "visible opacity-100" : "invisible opacity-0"
             }`}
           >
-            <div className="container-x flex h-16 items-center justify-between border-b border-white/10">
+            <div className="container-x flex h-16 items-center justify-between border-b border-white/15">
               <Link href="/" onClick={close} className="flex items-center gap-2.5" aria-label="Study Plus home">
                 <Image src="/images/logo-mark.png" alt="Study Plus logo" width={121} height={121} className="h-10 w-10" />
                 <span className="font-serif text-xl font-semibold">Study Plus</span>

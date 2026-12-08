@@ -27,7 +27,7 @@ export default function Home() {
       <JsonLd data={faqSchema()} />
 
       {/* Hero: full-screen looping video behind the headline */}
-      <section className="hero-screen relative isolate flex items-center overflow-hidden bg-navy">
+      <section className="hero-screen relative isolate flex items-center overflow-hidden bg-brand">
         {/* Still frame: shows instantly and stays as the fallback if a phone blocks autoplay */}
         <Image
           src="/video/hero2-poster.jpg"
@@ -40,7 +40,7 @@ export default function Home() {
         <div className="absolute inset-0 -z-10">
           <HeroVideo />
         </div>
-        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-b from-navy/75 via-navy/60 to-navy/80" />
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-b from-[#08405f]/75 via-brand/55 to-[#08405f]/80" />
         <div className="container-x py-12 text-center text-white">
           <h1 className="hero-title mx-auto font-bold leading-[1.1] text-balance text-white">{hero.h1}</h1>
           <div className="sun-rule mx-auto" />

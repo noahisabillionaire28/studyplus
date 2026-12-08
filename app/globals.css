@@ -9,8 +9,9 @@
   --color-rose: #d29bbb;        /* logo pink */
   --color-navy: #0c2f4a;        /* deep blue: headings and dark text */
   --color-brand-dark: #0b5a7e;  /* button hover */
-  --color-sky-soft: #d9eef8;    /* light blue sections: reviews, footer */
-  --color-tint: #eef7fb;        /* pale blue for 1-2 alternating sections */
+  --color-sky-soft: #d4ebfa;    /* baby blue sections: reviews, footer */
+  --color-carolina: #4b9cd3;    /* Carolina blue: header bar, mobile menu (navy text on it) */
+  --color-tint: #eef7fd;        /* pale blue for 1-2 alternating sections */
   --color-ink: #0c2f4a;         /* body text (deep blue) */
   --font-serif: var(--font-fraunces), Georgia, serif;
   --font-sans: var(--font-inter), system-ui, sans-serif;

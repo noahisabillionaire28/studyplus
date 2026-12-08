@@ -20,13 +20,13 @@ export default function Header() {
             priority
             className="h-10 w-10 md:h-12 md:w-12"
           />
-          <span className="font-serif text-xl font-semibold text-white md:text-2xl">Study Plus</span>
+          <span className="font-serif text-xl font-semibold md:text-2xl">Study Plus</span>
         </Link>
         <nav aria-label="Main" className="hidden md:block">
           <ul className="flex items-center gap-8 text-[15px] font-medium">
             {nav.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} className="py-2 hover:text-sun">
+                <Link href={item.href} className="py-2 transition-opacity hover:opacity-70">
                   {item.label}
                 </Link>
               </li>

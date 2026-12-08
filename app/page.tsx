@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
-import { getImageProps } from "next/image";
+import Image, { getImageProps } from "next/image";
 import Link from "next/link";
 import HeroVideo from "@/components/HeroVideo";
-import Icon from "@/components/Icon";
 import ContactSection from "@/components/ContactSection";
 import JsonLd from "@/components/JsonLd";
 import Reviews from "@/components/Reviews";
@@ -25,9 +24,6 @@ const { props: { srcSet: posterDesktop } } = getImageProps({
 const { props: posterMobile } = getImageProps({
   src: "/video/hero3-poster-mobile.jpg", alt: "", width: 864, height: 1556, sizes: "100vw", quality: 85,
 });
-
-// Logo tile colors, in logo order: blue, yellow, pink, light blue
-const tiles = ["bg-brand-light", "bg-sun", "bg-rose", "bg-sky"];
 
 export default function Home() {
   return (
@@ -62,12 +58,25 @@ export default function Home() {
           <p className="mx-auto mt-5 max-w-2xl text-center text-lg">Study Plus is a K–12 academic center in Cypress, CA, taught by real teachers.</p>
           <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {services.map((s, i) => (
-              <li key={s.id} id={s.id} className="rounded-xl bg-white p-6 shadow-sm">
-                <span className={`flex h-12 w-12 items-center justify-center rounded-lg text-navy ${tiles[i % 4]}`}>
-                  <Icon name={s.icon} />
-                </span>
-                <h3 className="mt-4 text-lg font-bold">{s.title}</h3>
-                <p className="mt-2 text-ink/80">{s.text}</p>
+              <li
+                key={s.id}
+                id={s.id}
+                className="flex flex-col rounded-2xl bg-white p-4 shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-lg"
+              >
+                <div className="flex h-40 items-center justify-center rounded-xl bg-tint">
+                  <Image
+                    src={s.image.src}
+                    alt={s.image.alt}
+                    width={s.image.width}
+                    height={s.image.height}
+                    sizes="160px"
+                    className={`h-28 w-auto max-w-[85%] object-contain ${s.image.src.endsWith(".jpg") ? "rounded-xl shadow-sm" : ""}`}
+                  />
+                </div>
+                <div className="px-2 pb-2 pt-5">
+                  <h3 className="text-lg font-bold">{s.title}</h3>
+                  <p className="mt-2 text-ink/80">{s.text}</p>
+                </div>
               </li>
             ))}
           </ul>

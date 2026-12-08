@@ -76,29 +76,32 @@ export const hero = {
 export type IconName = "home" | "book" | "laptop" | "piano";
 
 // The 4 services (from the Study Plus Instagram). Keep each `text` to one short, factual sentence.
-export const services: { id: string; title: string; icon: IconName; text: string }[] = [
+type ServiceImage = { src: string; width: number; height: number; alt: string };
+
+// Each service image keeps its own shape and colors (files in /public/images/services).
+export const services: { id: string; title: string; image: ServiceImage; text: string }[] = [
   {
     id: "academic-center",
     title: "K–12 Academic Center",
-    icon: "home",
+    image: { src: "/images/services/k12.jpg", width: 867, height: 648, alt: "K–12 academic center" },
     text: "After-school homework help, English, Math, and SAT/PSAT prep for K–12 students in Cypress.",
   },
   {
     id: "tutoring",
     title: "Private 1:1 & Small Group Tutoring",
-    icon: "book",
+    image: { src: "/images/services/one-on-one.png", width: 521, height: 383, alt: "One on One tutoring pencil logo" },
     text: "Personal tutoring with a real teacher, one-on-one or in a small group, for any K–12 subject.",
   },
   {
     id: "online",
     title: "Online & In-Person Options",
-    icon: "laptop",
+    image: { src: "/images/services/online.png", width: 550, height: 550, alt: "Computer screen icon for online learning" },
     text: "Learn at our Cypress center or from home online, whichever fits your family's schedule.",
   },
   {
     id: "piano",
     title: "Private Piano Lessons",
-    icon: "piano",
+    image: { src: "/images/services/piano.png", width: 912, height: 912, alt: "Piano keys icon" },
     text: "Private piano lessons for all ages, from beginner to intermediate.",
   },
 ];

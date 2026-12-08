@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
 import Icon from "@/components/Icon";
 import ContactSection from "@/components/ContactSection";
@@ -24,23 +23,14 @@ export default function Home() {
       <JsonLd data={organizationSchema()} />
       <JsonLd data={faqSchema()} />
 
-      {/* Hero */}
-      <section className="container-x grid items-center gap-10 py-12 md:grid-cols-2 md:py-20">
-        <div>
-          <h1 className="text-4xl font-bold leading-tight md:text-5xl">{hero.h1}</h1>
-          <div className="sun-rule" />
-          <p className="mt-5 text-lg md:text-xl">{hero.sub}</p>
-          <Link href="/contact" className="btn-primary mt-8">{hero.cta}</Link>
+      {/* Hero: fills the first screen so the next section stays below the fold */}
+      <section className="hero-screen flex items-center">
+        <div className="container-x py-12 text-center">
+          <h1 className="hero-title mx-auto font-bold leading-[1.1] text-balance">{hero.h1}</h1>
+          <div className="sun-rule mx-auto" />
+          <p className="mx-auto mt-6 max-w-xl text-lg text-balance text-ink/85 md:text-xl">{hero.sub}</p>
+          <Link href="/contact" className="btn-primary mt-9 px-8">{hero.cta}</Link>
         </div>
-        <Image
-          src="/images/classroom-placeholder.svg"
-          alt={hero.imageAlt}
-          width={1200}
-          height={900}
-          priority
-          sizes="(min-width: 768px) 50vw, 100vw"
-          className="h-auto w-full rounded-2xl"
-        />
       </section>
 
       {/* Services */}

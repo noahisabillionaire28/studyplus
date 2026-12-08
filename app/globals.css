@@ -61,3 +61,35 @@ details[open] .faq-icon { transform: rotate(45deg); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
+
+/* Hero fills the screen below the sticky header (mobile header has a second nav row). */
+.hero-screen {
+  min-height: calc(100svh - 6.75rem);
+  background:
+    radial-gradient(40rem 22rem at 12% 18%, rgb(94 188 222 / 0.10), transparent 70%),
+    radial-gradient(36rem 20rem at 88% 82%, rgb(252 211 105 / 0.14), transparent 70%);
+}
+@media (min-width: 768px) {
+  .hero-screen { min-height: calc(100svh - 5rem); }
+}
+.hero-title {
+  font-size: clamp(1.9rem, 7.6vw, 3rem);
+}
+@media (min-width: 1024px) {
+  .hero-title { font-size: min(2.75rem, 3.4vw); white-space: nowrap; }
+}
+
+/* Form success animation */
+@keyframes sp-pop { 0% { transform: scale(.6); opacity: 0 } 60% { transform: scale(1.08); opacity: 1 } 100% { transform: scale(1) } }
+@keyframes sp-draw { to { stroke-dashoffset: 0 } }
+@keyframes sp-rise { from { transform: translateY(10px); opacity: 0 } to { transform: none; opacity: 1 } }
+@keyframes sp-fade { from { opacity: 0 } to { opacity: 1 } }
+.sp-success { animation: sp-fade .3s ease-out both; }
+.sp-circle { animation: sp-pop .5s cubic-bezier(.2,.8,.2,1) both; }
+.sp-check { stroke-dasharray: 30; stroke-dashoffset: 30; animation: sp-draw .45s .35s ease-out forwards; }
+.sp-rise { animation: sp-rise .5s .55s ease-out both; }
+.sp-rise-2 { animation: sp-rise .5s .7s ease-out both; }
+@media (prefers-reduced-motion: reduce) {
+  .sp-success, .sp-circle, .sp-rise, .sp-rise-2 { animation: none; }
+  .sp-check { animation: none; stroke-dashoffset: 0; }
+}

@@ -2,9 +2,9 @@ import { areas, business } from "@/content/site";
 import ContactForm from "./ContactForm";
 import Icon from "./Icon";
 
-export default function ContactSection({ heading: Heading = "h2", title }: { heading?: "h1" | "h2"; title: string }) {
+export default function ContactSection({ heading: Heading = "h2", title, className = "" }: { heading?: "h1" | "h2"; title: string; className?: string }) {
   return (
-    <div className="container-x grid gap-10 py-14 md:py-20 lg:grid-cols-2">
+    <div className={`container-x grid gap-10 py-14 md:py-20 lg:grid-cols-2 ${className}`}>
       <div>
         <Heading id="contact-title" className="text-3xl font-bold md:text-4xl">{title}</Heading>
         <div className="sun-rule" />

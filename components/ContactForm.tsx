@@ -30,9 +30,15 @@ export default function ContactForm() {
 
   if (status === "ok") {
     return (
-      <p role="status" className="rounded-lg border border-sun bg-tint p-6 text-lg">
-        {form.success}
-      </p>
+      <div role="status" className="sp-success flex flex-col items-center py-10 text-center">
+        <span className="sp-circle flex h-20 w-20 items-center justify-center rounded-full bg-brand text-white shadow-lg shadow-brand/25">
+          <svg viewBox="0 0 24 24" className="h-10 w-10" fill="none" stroke="currentColor" strokeWidth={2.5} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path className="sp-check" d="M5 12.5l4.5 4.5L19 7.5" />
+          </svg>
+        </span>
+        <p className="sp-rise mt-6 font-serif text-2xl font-bold">Message sent!</p>
+        <p className="sp-rise-2 mt-2 max-w-sm text-ink/80">{form.success}</p>
+      </div>
     );
   }
 
@@ -75,7 +81,14 @@ export default function ContactForm() {
       </label>
       <div className="sm:col-span-2">
         <button type="submit" disabled={status === "sending"} className="btn-primary w-full sm:w-auto">
-          {status === "sending" ? "Sending…" : "Schedule a Free Tour"}
+          {status === "sending" ? (
+            <>
+              <span aria-hidden="true" className="mr-2 h-4 w-4 animate-spin rounded-full border-2 border-white/40 border-t-white" />
+              Sending…
+            </>
+          ) : (
+            "Schedule a Free Tour"
+          )}
         </button>
         {status === "error" && (
           <p role="alert" className="mt-3 text-sm text-brand">{form.error}</p>

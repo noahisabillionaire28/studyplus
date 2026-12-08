@@ -44,6 +44,10 @@ export default function ContactForm() {
 
   return (
     <form onSubmit={onSubmit} action="/api/contact" method="post" className="grid gap-4 sm:grid-cols-2">
+      {/* Spam trap: hidden from people, bots fill it in */}
+      <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
+        <label>Website<input name="website" tabIndex={-1} autoComplete="off" /></label>
+      </div>
       <label className="text-sm font-medium">
         Parent name *
         <input name="parentName" required autoComplete="name" className={input} />

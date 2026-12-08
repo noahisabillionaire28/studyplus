@@ -108,9 +108,8 @@ export const services: { id: string; title: string; image: ServiceImage; text: s
 export const teachersTeaser = "Every instructor is a real teacher.";
 
 // Real reviews copied word-for-word from Google and Yelp. Do not edit the names, stars, or text.
-// `more: true` means the review is cut off here; the card links to the full review.
 // Not added to schema on purpose: Google ignores a business's own reviews marked up on its own site.
-export const reviews: { name: string; source: "Google" | "Yelp"; stars: number; text: string; more?: boolean }[] = [
+export const reviews: { name: string; source: "Google" | "Yelp"; stars: number; text: string }[] = [
   {
     name: "Louie C.",
     source: "Yelp",
@@ -129,9 +128,7 @@ export const reviews: { name: string; source: "Google" | "Yelp"; stars: number; 
     name: "Yahya K.",
     source: "Yelp",
     stars: 5,
-    // REPLACE: paste the rest of this review from Yelp, then remove `more: true`.
-    text: "From the staff to the teachers, organizational structure, and meticulous attention to detail, there is no other academy I would recommend more highly. Mr. Kim, the owner, exemplifies a rare blend of professionalism, genuine care for both students and staff, and an unwavering…",
-    more: true,
+    text: "From the staff to the teachers, organizational structure, and meticulous attention to detail, there is no other academy I would recommend more highly. Mr. Kim, the owner, exemplifies a rare blend of professionalism, genuine care for both students and staff, and an unwavering commitment to excellence. If you're searching for the best afterschool program for your loved ones, look no further--you won't find a better one.",
   },
   { name: "김지환", source: "Google", stars: 5, text: "Cool place with chill folks" },
 ];

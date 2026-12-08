@@ -1,4 +1,4 @@
-import { business, reviews } from "@/content/site";
+import { reviews } from "@/content/site";
 import { icons } from "./SocialIcons";
 
 const yelp = icons.find((i) => i.name === "Yelp")!;
@@ -40,13 +40,8 @@ function Card({ r, i }: { r: (typeof reviews)[number]; i: number }) {
         <Stars n={r.stars} />
         <SourceLogo source={r.source} />
       </div>
-      <blockquote className="flex flex-1 flex-col justify-center py-4 text-base leading-relaxed text-ink/85">
+      <blockquote className="flex flex-1 flex-col justify-center py-4 text-[15px] leading-relaxed text-ink/85">
         <p>“{r.text}”</p>
-        {r.more && (
-          <a href={business.yelp} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block text-sm font-semibold text-brand hover:underline">
-            Read the full review on Yelp →
-          </a>
-        )}
       </blockquote>
       <figcaption className="mt-1 flex items-center gap-3 border-t border-black/5 pt-4">
         <span aria-hidden="true" className={`flex h-10 w-10 items-center justify-center rounded-full font-bold text-navy ${tiles[i % 4]}`}>

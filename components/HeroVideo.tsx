@@ -82,7 +82,7 @@ export default function HeroVideo() {
   return (
     <video
       ref={ref}
-      className="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-700"
+      className="absolute inset-0 h-full w-full object-cover object-[78%_center] opacity-0 md:object-center transition-opacity duration-700"
       autoPlay
       muted
       loop

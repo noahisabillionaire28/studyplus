@@ -35,17 +35,17 @@ export default function Home() {
           fill
           priority
           sizes="100vw"
-          className="-z-20 object-cover"
+          className="-z-20 object-cover object-[78%_center] md:object-center"
         />
         <div className="absolute inset-0 -z-10">
           <HeroVideo />
         </div>
-        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-b from-[#1b5a87]/75 via-[#2f7fb8]/50 to-[#1b5a87]/80" />
-        <div className="container-x py-12 text-center text-white">
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-b from-[#1b5a87]/55 via-[#2f7fb8]/25 to-[#1b5a87]/65 md:from-[#1b5a87]/75 md:via-[#2f7fb8]/50 md:to-[#1b5a87]/80" />
+        <div className="container-x py-12 text-center text-white [text-shadow:0_2px_12px_rgb(12_47_74/0.55)]">
           <h1 className="hero-title mx-auto font-bold leading-[1.1] text-balance text-white">{hero.h1}</h1>
           <div className="sun-rule mx-auto" />
           <p className="mx-auto mt-6 max-w-xl text-lg text-balance text-white md:text-xl">{hero.sub}</p>
-          <Link href="/contact" className="btn-white mt-9 px-8">{hero.cta}</Link>
+          <Link href="/contact" className="btn-white mt-9 px-8 [text-shadow:none]">{hero.cta}</Link>
         </div>
       </section>
 

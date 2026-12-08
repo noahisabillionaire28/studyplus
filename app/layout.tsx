@@ -27,7 +27,7 @@ export const viewport: Viewport = { themeColor: "#0E6E99", width: "device-width"
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${fraunces.variable} ${inter.variable}`}>
+    <html lang="en" data-scroll-behavior="smooth" className={`${fraunces.variable} ${inter.variable}`}>
       <body>
         <Header />
         <main id="main">{children}</main>

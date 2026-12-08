@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import BackHome from "@/components/BackHome";
 import CtaBand from "@/components/CtaBand";
 import JsonLd from "@/components/JsonLd";
@@ -44,11 +43,6 @@ export default function TeachersPage() {
             </li>
           ))}
         </ul>
-        <p className="mt-10">
-          <Link href="/#services" className="font-semibold text-brand hover:underline">See our services</Link>
-          {" · "}
-          <Link href="/#faq" className="font-semibold text-brand hover:underline">Read the FAQ</Link>
-        </p>
       </div>
       <CtaBand />
     </>

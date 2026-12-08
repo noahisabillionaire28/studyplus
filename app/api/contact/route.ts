@@ -9,8 +9,9 @@ import { ownerEmail, parentEmail, type Lead } from "@/lib/emails";
 //   LEAD_FROM_EMAIL       sender on a domain verified in Resend, e.g. "Study Plus <hello@studyplus.com>"
 //                         (until a domain is verified, leave it unset: leads go out from onboarding@resend.dev,
 //                          which only delivers to the Resend account's own email, and no parent confirmation is sent)
-//   SHEET_WEBHOOK_URL     Google Apps Script web app URL (see scripts/google-sheet-webhook.gs)
-//   SHEET_WEBHOOK_SECRET  the same password set in that script
+//   SHEET_WEBHOOK_URL     Google Apps Script web app URL (see scripts/google-sheet-webhook.gs).
+//                         Keep it private: the long random URL is what protects the sheet.
+//   SHEET_WEBHOOK_SECRET  optional extra password, only if the script checks one
 
 // Stop spreadsheet formula injection (cells starting with = + - @)
 const cell = (s: string) => (/^[=+\-@]/.test(s) ? `'${s}` : s);
@@ -73,12 +74,12 @@ export async function POST(req: Request) {
       subject: `Thanks for reaching out to ${business.name}!`, html: parentEmail(lead),
     }).catch((e) => console.error("[contact] parent confirmation failed", e)); // never blocks the lead
   }
-  if (SHEET_WEBHOOK_URL && SHEET_WEBHOOK_SECRET) {
+  if (SHEET_WEBHOOK_URL) {
     const row = Object.fromEntries(Object.entries(lead).map(([k, v]) => [k, cell(v)]));
     jobs.push(fetch(SHEET_WEBHOOK_URL, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ ...row, secret: SHEET_WEBHOOK_SECRET }),
+      body: JSON.stringify({ ...row, ...(SHEET_WEBHOOK_SECRET && { secret: SHEET_WEBHOOK_SECRET }) }),
     }).then(async (r) => { if (!r.ok || (await r.text()).trim() !== "ok") throw new Error(`Sheet ${r.status}`); }));
   }
 

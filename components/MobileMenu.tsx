@@ -4,7 +4,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
-import { business, nav } from "@/content/site";
+import { nav } from "@/content/site";
+import SocialIcons from "./SocialIcons";
 
 const links = [...nav, { label: "Contact", href: "/contact" }];
 
@@ -98,14 +99,11 @@ export default function MobileMenu() {
 
             <div
               style={{ transitionDelay: open ? "380ms" : "0ms" }}
-              className={`container-x pb-10 transition-all duration-500 ${open ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0"}`}
+              className={`container-x pb-12 transition-all duration-500 ${open ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0"}`}
             >
-              <Link href="/contact" onClick={close} className="btn-white w-full">
-                Contact Us
-              </Link>
-              <a href={business.phoneHref} className="mt-4 block text-center text-white/85">
-                or call <span className="font-semibold text-white">{business.phone}</span>
-              </a>
+              <div className="border-t border-white/10 pt-8">
+                <SocialIcons className="flex justify-center gap-6" />
+              </div>
             </div>
           </div>,
           document.body

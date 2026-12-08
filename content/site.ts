@@ -87,16 +87,16 @@ export const services: { id: string; title: string; image: ServiceImage; text: s
     text: "After-school homework help, English, Math, and SAT/PSAT prep for K–12 students in Cypress.",
   },
   {
-    id: "tutoring",
-    title: "Private 1:1 & Small Group Tutoring",
-    image: { src: "/images/services/one-on-one.png", width: 521, height: 383, alt: "One on One tutoring pencil logo" },
-    text: "Personal tutoring with a real teacher, one-on-one or in a small group, for any K–12 subject.",
-  },
-  {
     id: "online",
     title: "Online & In-Person Options",
     image: { src: "/images/services/online.png", width: 550, height: 550, alt: "Computer screen icon for online learning" },
     text: "Learn at our Cypress center or from home online, whichever fits your family's schedule.",
+  },
+  {
+    id: "tutoring",
+    title: "Private 1:1 & Small Group Tutoring",
+    image: { src: "/images/services/one-on-one.png", width: 521, height: 383, alt: "One on One tutoring pencil logo" },
+    text: "Personal tutoring with a real teacher, one-on-one or in a small group, for any K–12 subject.",
   },
   {
     id: "piano",

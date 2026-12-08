@@ -105,6 +105,35 @@ export const services: { id: string; title: string; icon: IconName; text: string
 
 export const teachersTeaser = "Every Study Plus instructor is a real teacher with classroom experience.";
 
+// Real reviews copied word-for-word from Google and Yelp. Do not edit the names, stars, or text.
+// `more: true` means the review is cut off here; the card links to the full review.
+// Not added to schema on purpose: Google ignores a business's own reviews marked up on its own site.
+export const reviews: { name: string; source: "Google" | "Yelp"; stars: number; text: string; more?: boolean }[] = [
+  {
+    name: "Louie C.",
+    source: "Yelp",
+    stars: 5,
+    text: "Amazing staff everyone very patient with our son. Study plus has helped her son improve academically thank you staff for all the hard work. We really appreciate you.",
+  },
+  { name: "Joanne Choo", source: "Google", stars: 5, text: "Mr. Phillip is the best" },
+  {
+    name: "Andrei P.",
+    source: "Yelp",
+    stars: 5,
+    text: "Study Plus has helped me so much with my studies. I was struggling with math and they really took the time to help me. Whenever I had a question or needed help on a problem, they gave me a complete explanation on how to do it and that really helped me a lot.",
+  },
+  { name: "Bryan Choo", source: "Google", stars: 5, text: "Very cool place and very professional teachers. I love here." },
+  {
+    name: "Yahya K.",
+    source: "Yelp",
+    stars: 5,
+    // REPLACE: paste the rest of this review from Yelp, then remove `more: true`.
+    text: "From the staff to the teachers, organizational structure, and meticulous attention to detail, there is no other academy I would recommend more highly. Mr. Kim, the owner, exemplifies a rare blend of professionalism, genuine care for both students and staff, and an unwavering…",
+    more: true,
+  },
+  { name: "김지환", source: "Google", stars: 5, text: "Cool place with chill folks" },
+];
+
 // Cities served: used in schema, llms.txt, FAQ, and one short line in the contact section.
 export const areas = {
   cities: [

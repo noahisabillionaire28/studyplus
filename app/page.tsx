@@ -5,6 +5,7 @@ import HeroVideo from "@/components/HeroVideo";
 import Icon from "@/components/Icon";
 import ContactSection from "@/components/ContactSection";
 import JsonLd from "@/components/JsonLd";
+import Reviews from "@/components/Reviews";
 import { faqSchema, organizationSchema } from "./schema";
 import { faq, hero, seo, services, teachersTeaser } from "@/content/site";
 
@@ -71,6 +72,8 @@ export default function Home() {
           </p>
         </div>
       </section>
+
+      <Reviews />
 
       {/* FAQ */}
       <section id="faq" aria-labelledby="faq-title">

@@ -93,3 +93,18 @@ details[open] .faq-icon { transform: rotate(45deg); }
   .sp-success, .sp-circle, .sp-rise, .sp-rise-2 { animation: none; }
   .sp-check { animation: none; stroke-dashoffset: 0; }
 }
+
+/* Reviews marquee */
+.marquee {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
+}
+.marquee-track { display: flex; width: max-content; animation: sp-marquee 70s linear infinite; }
+.marquee:hover .marquee-track, .marquee:focus-within .marquee-track { animation-play-state: paused; }
+@keyframes sp-marquee { to { transform: translateX(-50%) } }
+@media (max-width: 767px) { .marquee-track { animation-duration: 55s; } }
+@media (prefers-reduced-motion: reduce) {
+  .marquee { overflow-x: auto; -webkit-mask-image: none; mask-image: none; padding-inline: 1.25rem; }
+  .marquee-track { animation: none; }
+  .marquee-track > ul + ul { display: none; }
+}

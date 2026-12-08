@@ -1,4 +1,4 @@
-import { areas, business } from "@/content/site";
+import { business } from "@/content/site";
 import ContactForm from "./ContactForm";
 import Icon from "./Icon";
 
@@ -28,7 +28,6 @@ export default function ContactSection({ heading: Heading = "h2", title, classNa
           referrerPolicy="no-referrer-when-downgrade"
           className="mt-8 h-64 w-full rounded-xl border-0 shadow-sm"
         />
-        <p className="mt-4 text-sm text-ink/75">{areas.line}</p>
       </div>
       <div className="rounded-2xl bg-white p-6 shadow-sm md:p-8">
         <h2 className="text-2xl font-bold">Schedule a free tour</h2>

@@ -99,7 +99,7 @@ export default function Home() {
 
       {/* Contact */}
       <section id="contact" aria-labelledby="contact-title" className="bg-tint">
-        <ContactSection title="Visit Study Plus in Cypress" />
+        <ContactSection title="Visit Us" />
       </section>
 
     </>

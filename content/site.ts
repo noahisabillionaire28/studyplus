@@ -4,7 +4,7 @@
 // Items marked "REPLACE" are placeholders that need real info.
 // =====================================================================
 
-export const siteUrl = "https://study-plus.vercel.app"; // live URL (no trailing slash)
+export const siteUrl = "https://study-plus-lucrosai.vercel.app"; // live URL (no trailing slash)
 
 export const business = {
   name: "Study Plus",

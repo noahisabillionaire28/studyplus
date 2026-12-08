@@ -94,6 +94,9 @@ export default function ContactForm() {
             "Schedule a Free Tour"
           )}
         </button>
+        <p className="mt-3 text-xs text-ink/60">
+          We only use your info to contact you about Study Plus. <a href="/privacy" className="underline underline-offset-2 hover:text-brand">Privacy Policy</a>
+        </p>
         {status === "error" && (
           <p role="alert" className="mt-3 text-sm text-brand">{form.error}</p>
         )}

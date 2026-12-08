@@ -53,7 +53,10 @@ export default function Footer() {
         </nav>
       </div>
       <div className="border-t border-white/20">
-        <p className="container-x py-5 text-center text-xs text-white/80">© {new Date().getFullYear()} {business.name}. All rights reserved.</p>
+        <p className="container-x py-5 text-center text-xs text-white/80">
+          © {new Date().getFullYear()} {business.name}. All rights reserved. ·{" "}
+          <Link href="/privacy" className="underline-offset-4 hover:underline">Privacy Policy</Link>
+        </p>
       </div>
     </footer>
   );

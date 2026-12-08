@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import { getImageProps } from "next/image";
 import Link from "next/link";
 import HeroVideo from "@/components/HeroVideo";
 import Icon from "@/components/Icon";
@@ -17,6 +17,15 @@ export const metadata: Metadata = {
   twitter: { title: seo.home.title, description: seo.home.description },
 };
 
+// Hero still frames (shown instantly, before the video loads): a tall crop for
+// phones and a wide frame for larger screens, both matching their video file.
+const { props: { srcSet: posterDesktop } } = getImageProps({
+  src: "/video/hero3-poster.jpg", alt: "", width: 2560, height: 1400, sizes: "100vw", quality: 85,
+});
+const { props: posterMobile } = getImageProps({
+  src: "/video/hero3-poster-mobile.jpg", alt: "", width: 864, height: 1556, sizes: "100vw", quality: 85,
+});
+
 // Logo tile colors, in logo order: blue, yellow, pink, light blue
 const tiles = ["bg-brand-light", "bg-sun", "bg-rose", "bg-sky"];
 
@@ -29,14 +38,10 @@ export default function Home() {
       {/* Hero: full-screen looping video behind the headline */}
       <section className="hero-screen relative isolate flex items-center overflow-hidden bg-brand">
         {/* Still frame: shows instantly and stays as the fallback if a phone blocks autoplay */}
-        <Image
-          src="/video/hero2-poster.jpg"
-          alt=""
-          fill
-          priority
-          sizes="100vw"
-          className="-z-20 object-cover object-[78%_center] md:object-center"
-        />
+        <picture>
+          <source media="(min-width: 768px)" srcSet={posterDesktop} sizes="100vw" />
+          <img {...posterMobile} alt="" fetchPriority="high" loading="eager" className="absolute inset-0 -z-20 h-full w-full object-cover" />
+        </picture>
         <div className="absolute inset-0 -z-10">
           <HeroVideo />
         </div>

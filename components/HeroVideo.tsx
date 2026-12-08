@@ -25,11 +25,13 @@ export default function HeroVideo() {
     };
 
     // Load the video only after the page has painted, so the headline and still
-    // frame appear instantly. Phones get a smaller file.
+    // frame appear instantly. Each screen gets a sharp file sized for it:
+    // phones a tall version pre-cropped on the child, sharp/large screens 2560px,
+    // other desktops 1920px. MP4 (H.264) only: it loops reliably on iPhone.
     const load = () => {
-      const size = window.innerWidth < 768 ? "-720" : "";
-      // MP4 (H.264) only: it loops reliably on iPhone, where WebM can stall.
-      v.src = `/video/hero2${size}.mp4`;
+      const w = window.innerWidth;
+      const size = w < 768 ? "mobile" : w * window.devicePixelRatio > 1920 ? "2560" : "1920";
+      v.src = `/video/hero3-${size}.mp4`;
       v.addEventListener("canplay", () => v.classList.remove("opacity-0"), { once: true });
       play();
     };
@@ -82,7 +84,7 @@ export default function HeroVideo() {
   return (
     <video
       ref={ref}
-      className="absolute inset-0 h-full w-full object-cover object-[78%_center] opacity-0 md:object-center transition-opacity duration-700"
+      className="absolute inset-0 h-full w-full object-cover opacity-0 transition-opacity duration-700"
       autoPlay
       muted
       loop

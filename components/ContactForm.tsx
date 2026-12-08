@@ -4,7 +4,7 @@ import { useState } from "react";
 import { form, programs } from "@/content/site";
 
 const input =
-  "mt-1 block w-full min-h-12 rounded-md border border-black/20 bg-white px-3 py-2 text-base focus:border-burgundy focus:outline-none focus:ring-2 focus:ring-burgundy/30";
+  "mt-1 block w-full min-h-12 rounded-md border border-black/20 bg-white px-3 py-2 text-base focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/30";
 
 export default function ContactForm() {
   const [status, setStatus] = useState<"idle" | "sending" | "ok" | "error">("idle");
@@ -30,7 +30,7 @@ export default function ContactForm() {
 
   if (status === "ok") {
     return (
-      <p role="status" className="rounded-lg border border-gold bg-cream p-6 text-lg">
+      <p role="status" className="rounded-lg border border-sun bg-tint p-6 text-lg">
         {form.success}
       </p>
     );
@@ -78,7 +78,7 @@ export default function ContactForm() {
           {status === "sending" ? "Sending…" : "Schedule a Free Tour"}
         </button>
         {status === "error" && (
-          <p role="alert" className="mt-3 text-sm text-burgundy">{form.error}</p>
+          <p role="alert" className="mt-3 text-sm text-brand">{form.error}</p>
         )}
       </div>
     </form>

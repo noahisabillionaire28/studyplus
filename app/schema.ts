@@ -12,6 +12,7 @@ export function organizationSchema() {
     url: `${siteUrl}/`,
     telephone: business.phoneE164,
     image: `${siteUrl}/opengraph-image`,
+    logo: `${siteUrl}/images/study-plus-logo.png`,
     priceRange: "$$",
     address: {
       "@type": "PostalAddress",

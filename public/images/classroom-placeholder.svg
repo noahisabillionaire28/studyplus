@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
-  <rect width="1200" height="900" fill="#F5EFE3"/>
-  <rect x="160" y="110" width="880" height="420" rx="16" fill="#ffffff" stroke="#8B2E3A" stroke-width="6"/>
-  <path d="M230 210h420M230 280h560M230 350h360" stroke="#C9A961" stroke-width="14" stroke-linecap="round"/>
-  <text x="600" y="470" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#8B2E3A">Study Plus</text>
-  <rect x="140" y="640" width="400" height="24" rx="12" fill="#8B2E3A"/>
-  <rect x="660" y="640" width="400" height="24" rx="12" fill="#8B2E3A"/>
-  <circle cx="260" cy="590" r="36" fill="#6B1F2A"/><circle cx="420" cy="590" r="36" fill="#C9A961"/>
-  <circle cx="780" cy="590" r="36" fill="#C9A961"/><circle cx="940" cy="590" r="36" fill="#6B1F2A"/>
-  <text x="600" y="790" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#2B2B2B">Classroom photo placeholder — replace with a real photo</text>
+  <rect width="1200" height="900" fill="#EEF7FB"/>
+  <rect x="160" y="110" width="880" height="420" rx="16" fill="#ffffff" stroke="#158DC1" stroke-width="6"/>
+  <path d="M230 210h420M230 280h560M230 350h360" stroke="#FCD369" stroke-width="14" stroke-linecap="round"/>
+  <text x="600" y="470" text-anchor="middle" font-family="Georgia, serif" font-size="44" fill="#0E313A">Study Plus</text>
+  <rect x="140" y="640" width="400" height="24" rx="12" fill="#158DC1"/>
+  <rect x="660" y="640" width="400" height="24" rx="12" fill="#158DC1"/>
+  <circle cx="260" cy="590" r="36" fill="#D29BBB"/><circle cx="420" cy="590" r="36" fill="#FCD369"/>
+  <circle cx="780" cy="590" r="36" fill="#FCD369"/><circle cx="940" cy="590" r="36" fill="#D29BBB"/>
+  <text x="600" y="790" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#0E313A">Classroom photo placeholder — replace with a real photo</text>
 </svg>

@@ -1,13 +1,15 @@
+import Image from "next/image";
 import Link from "next/link";
 import { business, nav } from "@/content/site";
 
 export default function Footer() {
   return (
-    <footer className="bg-burgundy-dark text-white">
+    <footer className="bg-navy text-white">
       <div className="container-x grid gap-10 py-14 md:grid-cols-3">
         <div>
-          <p className="font-serif text-2xl font-bold">{business.name}</p>
-          <div className="mt-3 h-1 w-12 rounded bg-gold" />
+          <span className="inline-block rounded-xl bg-white p-3">
+            <Image src="/images/study-plus-logo.png" alt="Study Plus logo" width={139} height={175} className="h-24 w-auto" />
+          </span>
           <p className="mt-4 text-sm text-white/85">After-school program and tutoring in Cypress, CA for grades {business.grades}.</p>
         </div>
         <address className="not-italic text-sm leading-7 text-white/90">

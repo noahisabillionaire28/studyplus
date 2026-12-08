@@ -78,11 +78,12 @@ export async function POST(req: Request) {
 
   const { RESEND_API_KEY, LEAD_TO_EMAIL, LEAD_FROM_EMAIL, SHEET_WEBHOOK_URL, SHEET_WEBHOOK_SECRET } = process.env;
   const from = LEAD_FROM_EMAIL || `${business.name} <onboarding@resend.dev>`;
+  const ownerTo = (LEAD_TO_EMAIL ?? "").split(",").map((s) => s.trim().toLowerCase()).filter(Boolean);
   const jobs: Promise<unknown>[] = [];
 
-  if (RESEND_API_KEY && LEAD_TO_EMAIL) {
+  if (RESEND_API_KEY && ownerTo.length) {
     jobs.push(sendEmail({
-      from, to: LEAD_TO_EMAIL.split(",").map((s) => s.trim()), reply_to: lead.email,
+      from, to: ownerTo, reply_to: lead.email,
       subject: `New tour request: ${lead.parentName}${lead.program ? ` (${lead.program})` : ""}`,
       html: ownerEmail(lead),
     }));
@@ -90,7 +91,7 @@ export async function POST(req: Request) {
   let confirm: Promise<unknown> = Promise.resolve();
   if (RESEND_API_KEY && LEAD_FROM_EMAIL) {
     confirm = sendEmail({
-      from, to: [lead.email], reply_to: LEAD_TO_EMAIL?.split(",")[0]?.trim() || undefined,
+      from, to: [lead.email], reply_to: ownerTo[0] || undefined,
       subject: `We got your request — ${business.name}`, html: parentEmail(lead),
     }).catch((e) => console.error("[contact] parent confirmation failed", e)); // never blocks the lead
   }

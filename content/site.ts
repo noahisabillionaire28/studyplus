@@ -123,6 +123,7 @@ export const extras: { icon: IconName; image?: ServiceImage; title: string; text
   },
   {
     icon: "star",
+    image: { src: "/images/activities/celebrations.png", width: 565, height: 568, alt: "Celebrations illustration" },
     title: "Celebrations Together",
     text: "We mark the year as a community, so kids feel at home here.",
     items: ["Halloween", "Easter", "Veterans Day", "Holiday season"],

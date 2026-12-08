@@ -22,7 +22,7 @@ Live preview: https://study-plus-ten.vercel.app
 - [x] Resend: one agency account, one API key per client site.
 
 ### Still open, asking in this order
-1. [ ] Which email address is your Resend account under? (for test leads)
+1. [x] Test leads go to **Noah@lucrosai.com** (set in Vercel)
 2. [ ] Philip's email for leads (after his domain is connected)
 3. [ ] Philip's domain name (on Squarespace)
 4. [ ] Is a live Squarespace website on that domain now?
@@ -32,7 +32,7 @@ Live preview: https://study-plus-ten.vercel.app
 8. [ ] Summer or holiday camps? (Instagram research)
 9. [ ] Real teacher names, photos and bios for Teachers B–F (Philip)
 10. [ ] Real photos of the center (Philip or Instagram)
-11. [ ] The remaining questions in section 5, in order
+11. [ ] Everything in PHILIP-QUESTIONS.md
 
 ---
 
@@ -108,51 +108,4 @@ Live preview: https://study-plus-ten.vercel.app
 
 ## 5. Questions for Philip
 
-### The business
-1. In one sentence, what is Study Plus, in your words?
-2. Roughly how many students attend now, and how many can you hold?
-3. Which service brings in the most revenue: after-school, tutoring, SAT prep or piano?
-4. Which service do you most want to grow?
-5. How long has Study Plus been open, and what's the story behind it?
-6. What makes you different from other tutoring centers in Cypress?
-7. Who is the typical family? (Grades, area, language spoken at home, how they found you.)
-8. Do you serve any families in a language other than English, such as Korean or Spanish?
-
-### Programs and pricing
-9. What does the after-school program include, day by day? (School pickup? Snacks? Homework time? Enrichment?)
-10. Do you pick students up from school? If so, from which schools?
-11. Do you run summer or holiday camps?
-12. Should pricing go on the site? (Showing prices filters out the wrong families; hiding them gets more calls.)
-13. How do families pay: monthly tuition, packages or hourly?
-14. Are classes grouped by grade or level? What are the class sizes?
-15. Is online tutoring live over video, and on which platform?
-
-### Teachers
-16. How many teachers and staff do you have? Can we get their names, photos and short bios?
-17. Are the teachers credentialed or certified? Background-checked?
-18. Who teaches piano?
-
-### Proof and trust
-19. Do you have results to share, such as score improvements, grade gains or acceptances? Only real numbers.
-20. Can parents be quoted (with their permission) beyond the Google and Yelp reviews?
-21. Any awards, memberships or community involvement?
-22. Do you have photos of the real center: classrooms, the front of the building, the team?
-
-### Leads and the form
-23. Where should form submissions go? (Which email? Should a text go to which phone?)
-24. Who answers the leads, and how fast? (The site promises a call back within one business day.)
-25. Do you use any software now for scheduling, billing or student management? (For example Jackrabbit, Sawyer, QuickBooks or Google Sheets.)
-26. Would you rather families book a tour on a calendar than wait for a call back?
-27. Do you want to collect a deposit or enrollment fee online?
-28. Is there an enrollment season you should be ready for (August back-to-school, January)?
-
-### Brand and site
-29. Do you own a domain already? Do you have a business email?
-30. Any websites (tutoring centers or not) you love the look of?
-31. Anything on the current site you don't like, or something missing?
-32. Instagram: who posts, and how often? Should the site show the latest posts?
-
-### Goals
-33. What does success look like six months after launch? (New students per month?)
-34. What's the average value of one student, per month and per year?
-35. Are you open to running ads (Google or Meta) once the site is live?
+Moved to **PHILIP-QUESTIONS.md**, the short list to use on the next call.

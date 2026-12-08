@@ -83,7 +83,6 @@ export default function Home() {
       <section id="faq" aria-labelledby="faq-title">
         <div className="container-x py-14 md:py-20">
           <h2 id="faq-title" className="text-center text-3xl font-bold md:text-4xl">Questions Parents Ask</h2>
-          <div className="sun-rule mx-auto" />
           <div className="mx-auto mt-10 max-w-3xl divide-y divide-black/10 border-y border-black/10">
             {faq.map((f) => (
               <details key={f.q} className="group">

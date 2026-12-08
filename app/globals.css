@@ -16,7 +16,7 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 5rem;
+  scroll-padding-top: 5.5rem;
 }
 
 @layer base {
@@ -66,8 +66,8 @@ details[open] .faq-icon { transform: rotate(45deg); }
 /* Home hero slides up under the see-through header and fills the whole screen. */
 .hero-screen {
   min-height: 100svh;
-  margin-top: -6.75rem;
-  padding-top: 6.75rem;
+  margin-top: -4rem;
+  padding-top: 4rem;
 }
 @media (min-width: 768px) {
   .hero-screen { margin-top: -5rem; padding-top: 5rem; }

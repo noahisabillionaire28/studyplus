@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { nav } from "@/content/site";
 import HeaderShell from "./HeaderShell";
+import MobileMenu from "./MobileMenu";
 
 export default function Header() {
   return (
@@ -32,21 +33,11 @@ export default function Header() {
             ))}
           </ul>
         </nav>
-        <Link href="/contact" className="btn-primary min-h-11 px-5 py-2 text-sm md:text-base">
+        <Link href="/contact" className="btn-primary hidden min-h-11 px-5 py-2 md:inline-flex">
           Contact Us
         </Link>
+        <MobileMenu />
       </div>
-      <nav aria-label="Mobile" className="border-t border-white/15 md:hidden">
-        <ul className="container-x flex justify-between text-sm font-medium">
-          {nav.map((item) => (
-            <li key={item.href}>
-              <Link href={item.href} className="block py-3 hover:text-sun">
-                {item.label}
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </nav>
     </HeaderShell>
   );
 }

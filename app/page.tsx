@@ -40,7 +40,7 @@ export default function Home() {
         <div className="absolute inset-0 -z-10">
           <HeroVideo />
         </div>
-        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-b from-[#1b5a87]/55 via-[#2f7fb8]/25 to-[#1b5a87]/65 md:from-[#1b5a87]/75 md:via-[#2f7fb8]/50 md:to-[#1b5a87]/80" />
+        <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-b from-[#1b5a87]/55 via-[#2f7fb8]/25 to-[#1b5a87]/65" />
         <div className="container-x py-12 text-center text-white [text-shadow:0_2px_12px_rgb(12_47_74/0.55)]">
           <h1 className="hero-title mx-auto font-bold leading-[1.1] text-balance text-white">{hero.h1}</h1>
           <div className="sun-rule mx-auto" />

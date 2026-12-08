@@ -1,4 +1,4 @@
-import { business, faq, programs, areas, siteUrl, teachers } from "@/content/site";
+import { business, faq, services, areas, siteUrl, teachers } from "@/content/site";
 
 export const orgId = `${siteUrl}/#organization`;
 
@@ -33,16 +33,19 @@ export function organizationSchema() {
       },
     ],
     areaServed: areas.cities.map((c) => ({ "@type": "City", name: `${c}, CA` })),
-    knowsAbout: programs.map((p) => p.title),
+    knowsAbout: [
+      "After-school program", "Homework help", "English tutoring", "Math tutoring",
+      "SAT prep", "PSAT prep", "Private tutoring", "Online tutoring", "Piano lessons",
+    ],
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "Study Plus Programs",
-      itemListElement: programs.map((p) => ({
+      name: "Study Plus Services",
+      itemListElement: services.map((p) => ({
         "@type": "Offer",
         itemOffered: {
           "@type": "Service",
           name: p.title,
-          description: p.detail,
+          description: p.text,
           url: `${siteUrl}/#${p.id}`,
           provider: { "@id": orgId },
         },
@@ -64,16 +67,20 @@ export function faqSchema() {
   };
 }
 
+export function breadcrumbSchema(name: string, path: string) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Home", item: `${siteUrl}/` },
+      { "@type": "ListItem", position: 2, name, item: `${siteUrl}${path}` },
+    ],
+  };
+}
+
 export function teachersSchema() {
   return [
-    {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: `${siteUrl}/` },
-        { "@type": "ListItem", position: 2, name: "Our Teachers", item: `${siteUrl}/teachers` },
-      ],
-    },
+    breadcrumbSchema("Our Teachers", "/teachers"),
     {
       "@context": "https://schema.org",
       "@graph": teachers.map((t) => ({

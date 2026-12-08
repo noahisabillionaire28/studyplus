@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { form, programs } from "@/content/site";
+import { form, services } from "@/content/site";
 
 const input =
   "mt-1 block w-full min-h-12 rounded-md border border-black/20 bg-white px-3 py-2 text-base focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/30";
@@ -60,10 +60,10 @@ export default function ContactForm() {
         </select>
       </label>
       <label className="text-sm font-medium sm:col-span-2">
-        Program interest
+        Service interest
         <select name="program" className={input} defaultValue="">
-          <option value="" disabled>Select a program</option>
-          {programs.map((p) => (
+          <option value="" disabled>Select a service</option>
+          {services.map((p) => (
             <option key={p.id} value={p.title}>{p.title}</option>
           ))}
           <option value="Not sure">Not sure yet</option>

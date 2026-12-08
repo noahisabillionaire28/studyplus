@@ -50,7 +50,7 @@ export default function TeachersPage() {
           ))}
         </ul>
         <p className="mt-10">
-          <Link href="/#programs" className="font-semibold text-brand hover:underline">See our programs</Link>
+          <Link href="/#services" className="font-semibold text-brand hover:underline">See our services</Link>
           {" · "}
           <Link href="/#faq" className="font-semibold text-brand hover:underline">Read the FAQ</Link>
         </p>

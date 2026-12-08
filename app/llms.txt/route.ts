@@ -1,4 +1,4 @@
-import { areas, business, faq, programs, siteUrl } from "@/content/site";
+import { areas, business, faq, services, siteUrl } from "@/content/site";
 
 export const dynamic = "force-static";
 
@@ -15,10 +15,12 @@ export function GET() {
 - Hours: ${business.hours}
 - Grades: ${business.grades}
 - Teachers: Every instructor is a real teacher with classroom experience.
+- Instagram: ${business.instagram}
+- Yelp: ${business.yelp}
 - Mission: ${business.mission}
 
-## Programs
-${programs.map((p) => `- ${p.title} (${p.grades}): ${p.detail}`).join("\n")}
+## Services
+${services.map((s) => `- ${s.title}: ${s.text}`).join("\n")}
 
 ## Cities served
 ${business.name} is located in Cypress, CA and serves families from ${areas.cities.slice(1, -1).join(", ")}, and ${areas.cities.at(-1)}.
@@ -27,11 +29,11 @@ ${business.name} is located in Cypress, CA and serves families from ${areas.citi
 ${faq.map((f) => `### ${f.q}\n${f.a}`).join("\n\n")}
 
 ## Pages
-- [Home](${siteUrl}/): programs, daily schedule, FAQ, and contact
-- [Programs](${siteUrl}/#programs)
+- [Home](${siteUrl}/): services, FAQ, and contact
+- [Services](${siteUrl}/#services)
 - [Our Teachers](${siteUrl}/teachers)
 - [FAQ](${siteUrl}/#faq)
-- [Contact and directions](${siteUrl}/#contact)
+- [Contact and directions](${siteUrl}/contact)
 `;
   return new Response(body, { headers: { "Content-Type": "text/plain; charset=utf-8" } });
 }

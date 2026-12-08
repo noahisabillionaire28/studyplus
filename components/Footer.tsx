@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import SocialIcons from "./SocialIcons";
 import { business, nav } from "@/content/site";
 
 export default function Footer() {
@@ -10,7 +11,9 @@ export default function Footer() {
           <span className="inline-block rounded-xl bg-white p-3">
             <Image src="/images/study-plus-logo.png" alt="Study Plus logo" width={139} height={175} className="h-24 w-auto" />
           </span>
-          <p className="mt-4 text-sm text-white/85">After-school program and tutoring in Cypress, CA for grades {business.grades}.</p>
+          <p className="mt-4 text-sm text-white/85">K–12 academic center and tutoring in Cypress, CA.</p>
+          <p className="mt-5 text-sm font-semibold">Follow us</p>
+          <div className="mt-2"><SocialIcons /></div>
         </div>
         <address className="not-italic text-sm leading-7 text-white/90">
           <p className="font-semibold text-white">{business.name}</p>
@@ -23,7 +26,7 @@ export default function Footer() {
         <nav aria-label="Footer">
           <ul className="grid gap-1 text-sm">
             <li><Link href="/" className="inline-block py-1.5 hover:underline">Home</Link></li>
-            {nav.map((item) => (
+            {[...nav, { label: "Contact", href: "/contact" }].map((item) => (
               <li key={item.href}>
                 <Link href={item.href} className="inline-block py-1.5 hover:underline">{item.label}</Link>
               </li>

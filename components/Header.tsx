@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { business, nav } from "@/content/site";
-import Icon from "./Icon";
+import { nav } from "@/content/site";
 
 export default function Header() {
   return (
@@ -32,10 +31,9 @@ export default function Header() {
             ))}
           </ul>
         </nav>
-        <a href={business.phoneHref} className="btn-primary min-h-11 gap-2 px-4 py-2 text-sm sm:text-base">
-          <Icon name="phone" className="h-5 w-5" />
-          <span className="hidden lg:inline">Call</span> {business.phone}
-        </a>
+        <Link href="/contact" className="btn-primary min-h-11 px-5 py-2 text-sm md:text-base">
+          Contact Us
+        </Link>
       </div>
       <nav aria-label="Mobile" className="border-t border-black/5 md:hidden">
         <ul className="container-x flex justify-between text-sm font-medium">

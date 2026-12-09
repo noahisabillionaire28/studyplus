@@ -1,4 +1,5 @@
 import { reviews } from "@/content/site";
+import ReviewText from "./ReviewText";
 import { icons } from "./SocialIcons";
 
 const yelp = icons.find((i) => i.name === "Yelp")!;
@@ -35,20 +36,23 @@ function Stars({ n }: { n: number }) {
 
 function Card({ r, i }: { r: (typeof reviews)[number]; i: number }) {
   return (
-    <figure className="flex h-full w-[18rem] flex-col rounded-2xl bg-white p-6 text-ink shadow-md shadow-navy/10 ring-1 ring-black/10 sm:w-[24rem]">
-      <div className="flex items-center justify-between">
-        <Stars n={r.stars} />
-        <SourceLogo source={r.source} />
-      </div>
-      <blockquote className="flex flex-1 flex-col justify-center py-4 text-[15px] leading-relaxed text-ink/85">
-        <p>“{r.text}”</p>
-      </blockquote>
-      <figcaption className="mt-1 flex items-center gap-3 border-t border-black/5 pt-4">
-        <span aria-hidden="true" className={`flex h-10 w-10 items-center justify-center rounded-full font-bold text-navy ${tiles[i % 4]}`}>
+    <figure className="flex h-full w-[18rem] flex-col rounded-2xl bg-white p-6 text-ink ring-1 ring-black/10 sm:w-[24rem]">
+      <figcaption className="flex items-start gap-3">
+        <span aria-hidden="true" className={`flex h-12 w-12 shrink-0 items-center justify-center rounded-full text-lg font-bold text-navy ${tiles[i % 4]}`}>
           {r.name.charAt(0)}
         </span>
-        <span className="font-semibold">{r.name}</span>
+        <span className="min-w-0 flex-1">
+          <span className="block truncate text-lg font-bold leading-tight">{r.name}</span>
+          {r.date && <span className="mt-1 block text-sm text-ink/55">{r.date}</span>}
+        </span>
+        <SourceLogo source={r.source} />
       </figcaption>
+      <div className="mt-4">
+        <Stars n={r.stars} />
+      </div>
+      <blockquote>
+        <ReviewText text={r.text} />
+      </blockquote>
     </figure>
   );
 }

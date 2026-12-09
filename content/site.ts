@@ -58,12 +58,13 @@ export const gallery = {
   title: "Inside Study Plus",
   intro: "A look at where your child learns, practices, and grows every afternoon.",
   items: [
-    { caption: "Our center on Lincoln Ave", alt: "The Study Plus center at 5177 Lincoln Ave #2 in Cypress" },
-    { caption: "Homework time", alt: "Students doing homework in the main study room" },
-    { caption: "One-on-one help", alt: "A teacher helping a student with math" },
-    { caption: "The piano room", alt: "The piano room where kids take lessons" },
-    { caption: "Hands-on science", alt: "Students doing a hands-on science activity" },
-    { caption: "Summer field trips", alt: "Study Plus students on a summer field trip" },
+    { caption: "Dress-up day with our team", alt: "Study Plus teachers and students in costumes in front of the Study Plus sign", src: "/images/gallery/team.jpg", width: 1400, height: 1458 },
+    { caption: "Science experiments", alt: "A teacher guiding a student through a can-crush science experiment", src: "/images/gallery/science.jpg", width: 1302, height: 1124 },
+    { caption: "Our classroom", alt: "Students with a class project in a Study Plus classroom lined with books", src: "/images/gallery/classroom.jpg", width: 1054, height: 1408 },
+    { caption: "Aquarium field trip", alt: "Students at a touch tank on a summer trip to the aquarium", src: "/images/gallery/aquarium.jpg", width: 1340, height: 1052 },
+    { caption: "Building a volcano", alt: "Two students painting the volcano they built", src: "/images/gallery/volcano.jpg", width: 1028, height: 1290 },
+    { caption: "Arts and crafts", alt: "Students making paper and clay crafts with a teacher", src: "/images/gallery/crafts.jpg", width: 1042, height: 1358 },
+    { caption: "Beach day", alt: "Students playing in the sand on a summer beach trip", src: "/images/gallery/beach.jpg", width: 1052, height: 1404 },
   ] as GalleryItem[],
 };
 

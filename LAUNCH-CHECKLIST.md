@@ -28,7 +28,7 @@ Live preview: https://study-plus-ten.vercel.app
 7. [ ] Monthly after-school price and open spots (Philip)
 8. [~] Summer: field trips are posted (Aquarium, Discovery Cube, Knott's, park days). Ask Philip whether there's a summer program with a price.
 9. [ ] Real teacher names, photos and bios for Teachers B–F (Philip)
-10. [~] Photos: candidates on Instagram (piano room, trips, science lab). Need originals from Philip, plus parent OK for any kids' faces.
+10. [~] Photos: 7 Instagram photos are live in the Gallery. Still need: Philip's OK that parents agreed to kids' photos on the site, plus higher-quality originals if he has them.
 11. [ ] Everything in PHILIP-QUESTIONS.md (including the new "conflicts" section)
 12. [x] Test lead email arrived at Noah@lucrosai.com, and the row landed in the sheet
 

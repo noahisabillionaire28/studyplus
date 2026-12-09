@@ -148,9 +148,22 @@ export default function Gallery() {
         className="m-auto h-full max-h-none w-full max-w-none bg-transparent p-0 backdrop:bg-navy/90 backdrop:backdrop-blur-sm"
       >
         <div className="flex h-full flex-col items-center justify-center gap-4 px-4 py-16 md:px-20" onClick={(e) => e.target === e.currentTarget && close()}>
-          <div className="relative aspect-[3/2] w-full max-w-5xl overflow-hidden rounded-2xl bg-white shadow-2xl">
-            <Photo item={item} large sizes="(min-width: 1024px) 1024px, 100vw" />
-          </div>
+          {item.src ? (
+            <Image
+              key={item.src}
+              loading="eager"
+              src={item.src}
+              alt={item.alt}
+              width={item.width}
+              height={item.height}
+              sizes="(min-width: 1024px) 1024px, 100vw"
+              className="sp-fade-in max-h-[calc(100svh-10rem)] w-auto rounded-2xl object-contain shadow-2xl"
+            />
+          ) : (
+            <div className="relative aspect-[3/2] w-full max-w-5xl overflow-hidden rounded-2xl bg-white shadow-2xl">
+              <Photo item={item} large sizes="(min-width: 1024px) 1024px, 100vw" />
+            </div>
+          )}
           <p className="text-center text-white">
             <span className="font-semibold">{item.caption}</span>
             <span className="ml-3 text-white/60">{index + 1} / {items.length}</span>

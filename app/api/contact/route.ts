@@ -78,7 +78,7 @@ export async function POST(req: Request) {
   if (RESEND_API_KEY && ownerTo.length) {
     jobs.push(sendEmail({
       from, to: ownerTo, reply_to: lead.email,
-      subject: `New tour request: ${lead.parentName}${lead.program ? ` (${lead.program})` : ""}`,
+      subject: `New visit request: ${lead.parentName}${lead.program ? ` (${lead.program})` : ""}`,
       html: ownerEmail(lead),
     }));
   }

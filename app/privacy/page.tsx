@@ -39,7 +39,7 @@ export default function PrivacyPage() {
         <section>
           <h2>How we use it</h2>
           <ul>
-            <li>To call or email you back about a tour or our programs</li>
+            <li>To call or email you back about a visit or our programs</li>
             <li>To send you a confirmation that we received your request</li>
             <li>To keep a record of inquiries so no family is missed</li>
           </ul>

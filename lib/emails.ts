@@ -49,24 +49,24 @@ export function ownerEmail(l: Lead) {
 <div style="${font}background:${C.tint};border-left:4px solid ${C.blue};border-radius:8px;padding:14px 16px;font-size:15px;line-height:1.6;color:${C.navy}">${esc(l.message).replace(/\n/g, "<br>")}</div>`
     : "";
   const body = `<p style="${font}margin:0;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:${C.blue}">New lead</p>
-<h1 style="margin:6px 0 4px;font-family:Georgia,'Times New Roman',serif;font-size:26px;color:${C.navy}">Tour request from ${esc(l.parentName)}</h1>
+<h1 style="margin:6px 0 4px;font-family:Georgia,'Times New Roman',serif;font-size:26px;color:${C.navy}">Visit request from ${esc(l.parentName)}</h1>
 <p style="${font}margin:0 0 22px;font-size:14px;color:${C.muted}">${when} · from the website contact form</p>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border:1px solid ${C.line};border-radius:12px">${table}</table>
 ${message}
 <div style="margin-top:26px">${button(tel(l.phone), `Call ${esc(l.parentName.split(" ")[0])}`)}${button(`mailto:${esc(l.email)}`, "Send an email", false)}</div>`;
-  return layout(`${l.parentName} wants a tour${l.program ? ` (${l.program})` : ""}. Call ${l.phone}.`, body,
+  return layout(`${l.parentName} wants to visit${l.program ? ` (${l.program})` : ""}. Call ${l.phone}.`, body,
     `Tip: the faster you call back, the more likely the family enrolls.<br>Reply to this email to answer ${esc(l.parentName)} directly.`);
 }
 
 export function parentEmail(l: Lead) {
   const first = esc(l.parentName.split(" ")[0]);
   const body = `<h1 style="margin:0 0 12px;font-family:Georgia,'Times New Roman',serif;font-size:26px;color:${C.navy}">Thanks, ${first}! We got your request.</h1>
-<p style="${font}margin:0 0 14px;font-size:16px;line-height:1.65;color:${C.navy}">Thank you for reaching out to ${business.name}. A member of our team will call you within one business day to set up your free tour.</p>
+<p style="${font}margin:0 0 14px;font-size:16px;line-height:1.65;color:${C.navy}">Thank you for reaching out to ${business.name}. A member of our team will call you within one business day to set up your visit.</p>
 <p style="${font}margin:0 0 22px;font-size:16px;line-height:1.65;color:${C.navy}">On your visit, you'll see the center, meet our teachers, and get answers to any questions about your child.</p>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${C.tint};border-radius:12px"><tr><td style="${font}padding:16px 18px;font-size:14px;line-height:1.8;color:${C.navy}">
 <strong>${business.name}</strong><br>${business.fullAddress}<br>${business.hours}<br>
 <a href="${business.phoneHref}" style="color:${C.brand};font-weight:600;text-decoration:none">${business.phone}</a></td></tr></table>
 <div style="margin-top:24px">${button(business.phoneHref, "Call us")}${button(business.mapLink, "Get directions", false)}</div>`;
-  return layout(`We'll call you within one business day to set up your free tour.`, body,
-    `You're receiving this because you asked ${business.name} for a tour at ${siteUrl.replace(/^https?:\/\//, "")}.<br>Questions? Just reply to this email.`);
+  return layout(`We'll call you within one business day to set up your visit.`, body,
+    `You're receiving this because you asked ${business.name} for a visit at ${siteUrl.replace(/^https?:\/\//, "")}.<br>Questions? Just reply to this email.`);
 }

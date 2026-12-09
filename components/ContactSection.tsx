@@ -30,7 +30,7 @@ export default function ContactSection({ heading: Heading = "h2", title, classNa
         />
       </div>
       <div className="rounded-2xl bg-white p-6 shadow-sm ring-1 ring-black/10 md:p-8">
-        <h2 className="text-2xl font-bold">Schedule a free tour</h2>
+        <h2 className="text-2xl font-bold">Schedule a visit</h2>
         <p className="mt-2 text-ink/80">We&apos;ll call you back within one business day.</p>
         <div className="mt-6"><ContactForm /></div>
       </div>

@@ -79,16 +79,16 @@ export const seo = {
       "Every Study Plus instructor is a real teacher. Meet the owner and educators behind our K–12 after-school program, tutoring, and piano lessons in Cypress, CA.",
   },
   contact: {
-    title: "Contact Study Plus | Schedule a Free Tour in Cypress, CA",
+    title: "Contact Study Plus | Schedule a Visit in Cypress, CA",
     description:
-      "Contact Study Plus at 5177 Lincoln Ave #2, Cypress, CA 90630 or call (714) 699-1050. Open Monday–Friday 8:00 AM – 6:00 PM. Schedule a free tour.",
+      "Contact Study Plus at 5177 Lincoln Ave #2, Cypress, CA 90630 or call (714) 699-1050. Open Monday–Friday 8:00 AM – 6:00 PM. Schedule a visit.",
   },
 };
 
 export const hero = {
   h1: "After-School Program & Tutoring in Cypress, CA",
   tagline: "The World's Best After School Program",
-  cta: "Schedule a Free Tour",
+  cta: "Schedule a Visit",
   imageAlt: "Classroom at Study Plus in Cypress, CA where K–12 students learn with a teacher",
 };
 
@@ -238,14 +238,14 @@ export const faq = [
     a: "Yes, Study Plus serves families from many cities near Cypress. Students come from Los Alamitos, La Palma, Buena Park, Garden Grove, Stanton, Anaheim, Cerritos, Lakewood, Hawaiian Gardens, and Long Beach.",
   },
   {
-    q: "How do I enroll or schedule a tour?",
-    a: "Call Study Plus at (714) 699-1050 or send the contact form to schedule a free tour. During the visit, you can see the center, meet the teachers, and ask any questions.",
+    q: "How do I enroll or schedule a visit?",
+    a: "Call Study Plus at (714) 699-1050 or send the contact form to schedule a visit. During the visit, you can see the center, meet the teachers, and ask any questions.",
   },
 ];
 
 export const cta = {
   title: "Give your child an edge this school year",
-  text: "Schedule a free tour of Study Plus in Cypress, CA.",
+  text: "Schedule a visit of Study Plus in Cypress, CA.",
 };
 
 // REPLACE: all teachers below are placeholders. Use real names, roles, and bios.

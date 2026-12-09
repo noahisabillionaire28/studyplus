@@ -114,9 +114,6 @@ export default function Gallery() {
                 className="relative block aspect-[4/5] w-full overflow-hidden rounded-2xl bg-tint"
               >
                 <Image src={it.src} alt={it.alt} fill sizes="84vw" className="object-cover" />
-                <span className="absolute bottom-3 right-3 rounded-full bg-black/45 px-2.5 py-1 text-xs font-medium text-white backdrop-blur">
-                  {i + 1} / {items.length}
-                </span>
               </button>
             </li>
           ))}
@@ -139,7 +136,7 @@ export default function Gallery() {
         <div className="flex h-full flex-col">
           {/* Top bar */}
           <div className="flex items-center justify-between px-5 py-4 md:px-8">
-            <span className="text-sm tabular-nums text-white/70">{index + 1} / {items.length}</span>
+            <span />
             <button type="button" onClick={close} aria-label="Close" className="-mr-2 flex h-11 w-11 items-center justify-center rounded-full transition hover:bg-white/10">
               <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
             </button>

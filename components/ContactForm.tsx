@@ -81,7 +81,7 @@ export default function ContactForm() {
       </label>
       <label className="text-sm font-medium sm:col-span-2">
         Message
-        <textarea name="message" rows={4} className={`${input} min-h-28`} placeholder="Tell us about your child or ask to schedule a tour." />
+        <textarea name="message" rows={4} className={`${input} min-h-28`} placeholder="Tell us about your child or ask to schedule a visit." />
       </label>
       <div className="sm:col-span-2">
         <button type="submit" disabled={status === "sending"} className="btn-primary w-full sm:w-auto">
@@ -91,7 +91,7 @@ export default function ContactForm() {
               Sending…
             </>
           ) : (
-            "Schedule a Free Tour"
+            "Schedule a Visit"
           )}
         </button>
         <p className="mt-3 text-xs text-ink/60">

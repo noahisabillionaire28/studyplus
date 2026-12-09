@@ -137,6 +137,7 @@ export const teachersTeaser = "Every instructor is a real teacher.";
 export const reviews: { name: string; source: "Google" | "Yelp"; stars: number; date?: string; text: string }[] = [
   {
     name: "Louie C.",
+    date: "June 30, 2026",
     source: "Yelp",
     stars: 5,
     text: "Amazing staff everyone very patient with our son. Study plus has helped her son improve academically thank you staff for all the hard work. We really appreciate you.",
@@ -144,6 +145,7 @@ export const reviews: { name: string; source: "Google" | "Yelp"; stars: number; 
   { name: "Joanne Choo", source: "Google", stars: 5, date: "November 17, 2025", text: "Mr. Phillip is the best" },
   {
     name: "Andrei P.",
+    date: "June 20, 2023",
     source: "Yelp",
     stars: 5,
     text: "Study Plus has helped me so much with my studies. I was struggling with math and they really took the time to help me. Whenever I had a question or needed help on a problem, they gave me a complete explanation on how to do it and that really helped me a lot.",
@@ -151,6 +153,7 @@ export const reviews: { name: string; source: "Google" | "Yelp"; stars: number; 
   { name: "Bryan Choo", source: "Google", stars: 5, date: "June 8, 2026", text: "Very cool place and very professional teachers. I love here." },
   {
     name: "Yahya K.",
+    date: "August 7, 2025",
     source: "Yelp",
     stars: 5,
     text: "From the staff to the teachers, organizational structure, and meticulous attention to detail, there is no other academy I would recommend more highly. Mr. Kim, the owner, exemplifies a rare blend of professionalism, genuine care for both students and staff, and an unwavering commitment to excellence. If you're searching for the best afterschool program for your loved ones, look no further--you won't find a better one.",

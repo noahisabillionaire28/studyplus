@@ -66,7 +66,7 @@ export default function Gallery() {
         <h2 id="gallery-title" className="text-center text-3xl font-bold md:text-4xl">{gallery.title}</h2>
 
         {/* Desktop: one large photo + four small, one rounded block */}
-        <div className="relative mt-10 hidden md:mt-12 md:block">
+        <div className="mt-10 hidden md:mt-12 md:block">
           <ul className="grid h-[30rem] grid-cols-4 grid-rows-2 gap-2 overflow-hidden rounded-3xl lg:h-[34rem]">
             {items.slice(0, 5).map((it, i) => (
               <li key={it.src} className={i === 0 ? "col-span-2 row-span-2" : ""}>
@@ -90,10 +90,14 @@ export default function Gallery() {
               </li>
             ))}
           </ul>
+
+        </div>
+
+        <div className="mt-6 hidden justify-center md:flex">
           <button
             type="button"
             onClick={() => open(0)}
-            className="absolute bottom-5 right-5 inline-flex items-center gap-2 rounded-full bg-white px-4 py-2.5 text-sm font-semibold text-navy shadow-lg shadow-black/10 ring-1 ring-black/5 transition hover:-translate-y-0.5 hover:shadow-xl"
+            className="inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-[15px] font-semibold text-navy ring-1 ring-black/15 transition hover:bg-tint"
           >
             <GridIcon /> Show all {items.length} photos
           </button>

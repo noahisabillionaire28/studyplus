@@ -33,7 +33,7 @@ export default function Header() {
             ))}
           </ul>
         </nav>
-        <Link href="/contact" className="btn hidden min-h-11 bg-white px-5 py-2 text-brand hover:bg-tint md:inline-flex group-data-[solid=true]:bg-carolina group-data-[solid=true]:text-white group-data-[solid=true]:hover:bg-[#3f8fc7]">
+        <Link href="/contact" className="btn hidden min-h-11 bg-carolina px-5 py-2 text-white hover:bg-[#3f8fc7] md:inline-flex">
           Contact Us
         </Link>
         <MobileMenu />

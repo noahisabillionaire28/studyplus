@@ -69,9 +69,9 @@ export const gallery = {
 
 export const seo = {
   home: {
-    title: "Study Plus | After-School Program & Tutoring in Cypress, CA",
+    title: "Study Plus | The Best After School Program in Cypress, California",
     description:
-      "Study Plus is a K–12 after-school program and tutoring center in Cypress, CA. Homework help, 1:1 and small group tutoring online or in person, and kids piano lessons. Call (714) 699-1050.",
+      "The best after school program in Cypress, California. Study Plus offers K–12 homework help, 1:1 and small group tutoring, and kids piano lessons. Call (714) 699-1050.",
   },
   teachers: {
     title: "Meet Our Teachers | Study Plus Cypress, CA",

@@ -39,7 +39,7 @@ html {
   @apply inline-flex min-h-12 items-center justify-center rounded-md px-6 py-3 text-base font-semibold transition-colors focus-visible:outline-2 focus-visible:outline-offset-2;
 }
 @utility btn-primary {
-  @apply btn bg-brand text-white hover:bg-brand-dark focus-visible:outline-brand;
+  @apply btn bg-carolina text-white hover:bg-[#3f8fc7] focus-visible:outline-brand;
 }
 @utility btn-outline {
   @apply btn border-2 border-brand text-brand hover:bg-brand hover:text-white focus-visible:outline-brand;
@@ -72,10 +72,10 @@ details[open] .faq-icon { transform: rotate(45deg); }
   .hero-screen { margin-top: -5rem; padding-top: 5rem; }
 }
 .hero-title {
-  font-size: clamp(1.9rem, 7.6vw, 3rem);
+  font-size: clamp(2.25rem, 9vw, 3.5rem);
 }
 @media (min-width: 1024px) {
-  .hero-title { font-size: min(2.75rem, 3.4vw); white-space: nowrap; }
+  .hero-title { font-size: min(4.5rem, 5.2vw); }
 }
 
 /* Form success animation */

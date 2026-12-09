@@ -47,8 +47,9 @@ export default function Home() {
         </div>
         <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-b from-[#1b5a87]/55 via-[#2f7fb8]/25 to-[#1b5a87]/65" />
         <div className="container-x py-12 text-center text-white [text-shadow:0_2px_12px_rgb(12_47_74/0.55)]">
-          <h1 className="hero-title mx-auto font-bold leading-[1.1] text-balance text-white">{hero.h1}</h1>
-          <Link href="/contact" className="btn mt-8 bg-carolina px-8 text-white shadow-lg shadow-navy/20 [text-shadow:none] hover:bg-[#3f8fc7] focus-visible:outline-white md:mt-10">
+          <h1 className="text-sm font-semibold uppercase tracking-[0.18em] text-white/90 md:text-base">{hero.h1}</h1>
+          <p className="hero-title mx-auto mt-4 max-w-4xl font-bold leading-[1.08] text-balance text-white">{hero.tagline}</p>
+          <Link href="/contact" className="btn-primary mt-8 px-8 shadow-lg shadow-navy/20 [text-shadow:none] focus-visible:outline-white md:mt-10">
             {hero.cta}
           </Link>
         </div>

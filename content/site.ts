@@ -87,6 +87,7 @@ export const seo = {
 
 export const hero = {
   h1: "After-School Program & Tutoring in Cypress, CA",
+  tagline: "The World's Best After School Program",
   cta: "Schedule a Free Tour",
   imageAlt: "Classroom at Study Plus in Cypress, CA where K–12 students learn with a teacher",
 };

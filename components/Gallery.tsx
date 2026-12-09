@@ -81,7 +81,6 @@ export default function Gallery() {
       <div className="container-x py-16 md:py-24">
         <div className="mx-auto max-w-2xl text-center">
           <h2 id="gallery-title" className="text-3xl font-bold md:text-4xl">{gallery.title}</h2>
-          <p className="mt-3 text-ink/75 md:text-lg">{gallery.intro}</p>
         </div>
 
         {/* Desktop: one large photo + four small (bento) */}

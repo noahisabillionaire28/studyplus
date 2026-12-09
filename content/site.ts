@@ -56,7 +56,6 @@ export const nav = [
 export type GalleryItem = { caption: string; alt: string; src?: string; width?: number; height?: number };
 export const gallery = {
   title: "Inside Study Plus",
-  intro: "A look at where your child learns, practices, and grows every afternoon.",
   items: [
     { caption: "Dress-up day with our team", alt: "Study Plus teachers and students in costumes in front of the Study Plus sign", src: "/images/gallery/team.jpg", width: 1400, height: 1458 },
     { caption: "Science experiments", alt: "A teacher guiding a student through a can-crush science experiment", src: "/images/gallery/science.jpg", width: 1302, height: 1124 },

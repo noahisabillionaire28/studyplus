@@ -7,9 +7,6 @@ Live preview: https://study-plus-ten.vercel.app
 ## 🚨 Fix first
 
 - [x] **Contact form connected.** Branded email (Resend) and Google Sheet both tested and working. Still to do: Philip's domain in Resend, then switch the lead email to Philip.
-  - The page says "Message sent!", but the details are only written to a server log.
-  - Every lead sent today is lost.
-  - It needs email delivery before any traffic goes to the site. See section 3.
 
 ---
 
@@ -33,7 +30,7 @@ Live preview: https://study-plus-ten.vercel.app
 9. [ ] Real teacher names, photos and bios for Teachers B–F (Philip)
 10. [~] Photos: candidates on Instagram (piano room, trips, science lab). Need originals from Philip, plus parent OK for any kids' faces.
 11. [ ] Everything in PHILIP-QUESTIONS.md (including the new "conflicts" section)
-12. [ ] Did the test lead email arrive at Noah@lucrosai.com?
+12. [x] Test lead email arrived at Noah@lucrosai.com, and the row landed in the sheet
 
 ---
 
@@ -48,9 +45,9 @@ Live preview: https://study-plus-ten.vercel.app
 ### Form and leads
 - [x] Email Philip every time someone submits the form.
 - [ ] Send the parent an automatic "we got your request" email.
-- [x] Add spam protection: a hidden honeypot field plus rate limiting. Add Cloudflare Turnstile only if spam gets through.
+- [x] Add spam protection: a hidden honeypot field plus rate limiting (5 per 10 minutes per visitor). Add Cloudflare Turnstile only if spam gets through.
 - [x] Store every lead somewhere permanent (Google Sheet, Airtable or a CRM), so nothing is lost if an email fails.
-- [ ] Test it end to end from a phone and a laptop.
+- [x] Test it end to end from a phone and a laptop. (Phone fix: "Message sent!" now scrolls into view.)
 
 ### Real content
 - [ ] Teachers B–F are placeholders. Get real names, photos, roles and bios, or remove the cards.
@@ -81,8 +78,8 @@ Live preview: https://study-plus-ten.vercel.app
 
 **Recommended: Resend plus Google Sheets.** It's the simplest setup that's reliable.
 
-- [ ] Create a Resend account (free tier: 3,000 emails a month) and verify the domain.
-- [ ] Add the `RESEND_API_KEY` to Vercel's environment variables.
+- [~] Create a Resend account (done) and verify the domain (waiting on Philip's domain).
+- [x] Add the `RESEND_API_KEY` to Vercel's environment variables.
 - [ ] The form handler (`app/api/contact/route.ts`) then:
   1. Emails Philip the lead: name, phone, email, grade, service and message.
   2. Emails the parent a branded confirmation.

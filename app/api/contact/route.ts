@@ -16,6 +16,16 @@ import { ownerEmail, parentEmail, type Lead } from "@/lib/emails";
 // Stop spreadsheet formula injection (cells starting with = + - @)
 const cell = (s: string) => (/^[=+\-@]/.test(s) ? `'${s}` : s);
 
+// Basic rate limit: 5 submissions per IP every 10 minutes (per server instance; stops simple spam bursts).
+const hits = new Map<string, number[]>();
+function tooMany(ip: string) {
+  const now = Date.now();
+  const recent = (hits.get(ip) ?? []).filter((t) => now - t < 10 * 60_000);
+  recent.push(now);
+  hits.set(ip, recent);
+  if (hits.size > 5000) hits.clear();
+  return recent.length > 5;
+}
 
 async function sendEmail(body: Record<string, unknown>) {
   const res = await fetch("https://api.resend.com/emails", {
@@ -27,6 +37,11 @@ async function sendEmail(body: Record<string, unknown>) {
 }
 
 export async function POST(req: Request) {
+  const ip = req.headers.get("x-forwarded-for")?.split(",")[0].trim() || "unknown";
+  if (tooMany(ip)) {
+    return NextResponse.json({ ok: false, error: "Too many requests. Please call us." }, { status: 429 });
+  }
+
   const isJson = req.headers.get("content-type")?.includes("application/json");
   let data: Record<string, unknown> = {};
   try {

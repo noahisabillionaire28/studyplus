@@ -30,7 +30,7 @@ export default function ContactForm() {
 
   if (status === "ok") {
     return (
-      <div role="status" className="sp-success flex flex-col items-center py-10 text-center">
+      <div role="status" ref={(el) => el?.scrollIntoView({ behavior: "smooth", block: "center" })} className="sp-success flex flex-col items-center py-10 text-center">
         <span className="sp-circle flex h-20 w-20 items-center justify-center rounded-full bg-brand text-white shadow-lg shadow-brand/25">
           <svg viewBox="0 0 24 24" className="h-10 w-10" fill="none" stroke="currentColor" strokeWidth={2.5} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
             <path className="sp-check" d="M5 12.5l4.5 4.5L19 7.5" />

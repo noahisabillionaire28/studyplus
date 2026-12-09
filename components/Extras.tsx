@@ -5,12 +5,12 @@ import { extras } from "@/content/site";
 // "More than homework": real Study Plus activities (field trips, science, celebrations).
 export default function Extras() {
   return (
-    <section id="activities" aria-labelledby="activities-title" className="bg-tint">
+    <section id="activities" aria-labelledby="activities-title">
       <div className="container-x py-16 md:py-24">
         <h2 id="activities-title" className="text-center text-3xl font-bold md:text-4xl">More Than Homework</h2>
         <ul className="mt-10 grid gap-5 md:mt-12 md:grid-cols-3 lg:gap-6">
           {extras.map((e) => (
-            <li key={e.title} className="rounded-xl bg-white p-6 shadow-sm md:p-7">
+            <li key={e.title} className="rounded-xl bg-white p-6 shadow-sm ring-1 ring-black/10 md:p-7">
               {e.image ? (
                 <Image src={e.image.src} alt={e.image.alt} width={e.image.width} height={e.image.height} sizes="120px" className="h-14 w-auto" />
               ) : (

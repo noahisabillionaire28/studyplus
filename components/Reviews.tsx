@@ -35,7 +35,7 @@ function Stars({ n }: { n: number }) {
 
 function Card({ r, i }: { r: (typeof reviews)[number]; i: number }) {
   return (
-    <figure className="flex h-full w-[18rem] flex-col rounded-2xl bg-white p-6 text-ink shadow-md shadow-navy/10 ring-1 ring-black/5 sm:w-[24rem]">
+    <figure className="flex h-full w-[18rem] flex-col rounded-2xl bg-white p-6 text-ink shadow-md shadow-navy/10 ring-1 ring-black/10 sm:w-[24rem]">
       <div className="flex items-center justify-between">
         <Stars n={r.stars} />
         <SourceLogo source={r.source} />

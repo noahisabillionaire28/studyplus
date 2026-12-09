@@ -4,6 +4,7 @@ import Link from "next/link";
 import HeroVideo from "@/components/HeroVideo";
 import ContactSection from "@/components/ContactSection";
 import JsonLd from "@/components/JsonLd";
+import Divider from "@/components/Divider";
 import Reviews from "@/components/Reviews";
 import FaqList from "@/components/FaqList";
 import Extras from "@/components/Extras";
@@ -53,12 +54,12 @@ export default function Home() {
       </section>
 
       {/* Services */}
-      <section id="services" aria-labelledby="services-title" className="bg-tint">
+      <section id="services" aria-labelledby="services-title">
         <div className="container-x py-16 md:py-24">
           <h2 id="services-title" className="text-center text-3xl font-bold md:text-4xl">Our Services</h2>
           <ul className="mt-10 grid gap-5 sm:grid-cols-2 md:mt-12 lg:grid-cols-4 lg:gap-6">
             {services.map((s, i) => (
-              <li key={s.id} id={s.id} className="rounded-xl bg-white p-6 shadow-sm">
+              <li key={s.id} id={s.id} className="rounded-xl bg-white p-6 shadow-sm ring-1 ring-black/10">
                 <Image
                   src={s.image.src}
                   alt={s.image.alt}
@@ -79,9 +80,11 @@ export default function Home() {
         </div>
       </section>
 
+      <Divider />
       <Reviews />
-
+      <Divider />
       <Extras />
+      <Divider />
 
       {/* FAQ */}
       <section id="faq" aria-labelledby="faq-title">
@@ -91,8 +94,10 @@ export default function Home() {
         </div>
       </section>
 
+      <Divider />
+
       {/* Contact */}
-      <section id="contact" aria-labelledby="contact-title" className="bg-tint">
+      <section id="contact" aria-labelledby="contact-title">
         <ContactSection title="Visit Us" />
       </section>
 

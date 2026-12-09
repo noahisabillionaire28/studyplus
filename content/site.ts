@@ -50,10 +50,10 @@ export const nav = [
 ];
 
 // Gallery: real photos of the Study Plus center. To add one, put the file in
-// public/images/gallery/ and set `src` (plus width/height). Items without `src`
-// show a labeled placeholder. First photo is the large one. Only use photos of
+// public/images/gallery/ and add an entry with src, width and height.
+// First photo is the large one. Only use photos of
 // kids with written parent permission, or with faces turned away.
-export type GalleryItem = { caption: string; alt: string; src?: string; width?: number; height?: number };
+export type GalleryItem = { caption: string; alt: string; src: string; width: number; height: number };
 export const gallery = {
   title: "Inside Study Plus",
   items: [

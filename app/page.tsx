@@ -5,6 +5,7 @@ import HeroVideo from "@/components/HeroVideo";
 import ContactSection from "@/components/ContactSection";
 import JsonLd from "@/components/JsonLd";
 import Divider from "@/components/Divider";
+import Gallery from "@/components/Gallery";
 import Reviews from "@/components/Reviews";
 import FaqList from "@/components/FaqList";
 import Extras from "@/components/Extras";
@@ -52,6 +53,9 @@ export default function Home() {
           </Link>
         </div>
       </section>
+
+      <Gallery />
+      <Divider />
 
       {/* Services */}
       <section id="services" aria-labelledby="services-title">

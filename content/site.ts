@@ -43,10 +43,29 @@ export const business = {
 
 
 export const nav = [
+  { label: "Gallery", href: "/#gallery" },
   { label: "Services", href: "/#services" },
   { label: "Our Teachers", href: "/teachers" },
   { label: "FAQ", href: "/#faq" },
 ];
+
+// Gallery: real photos of the Study Plus center. To add one, put the file in
+// public/images/gallery/ and set `src` (plus width/height). Items without `src`
+// show a labeled placeholder. First photo is the large one. Only use photos of
+// kids with written parent permission, or with faces turned away.
+export type GalleryItem = { caption: string; alt: string; src?: string; width?: number; height?: number };
+export const gallery = {
+  title: "Inside Study Plus",
+  intro: "A look at where your child learns, practices, and grows every afternoon.",
+  items: [
+    { caption: "Our center on Lincoln Ave", alt: "The Study Plus center at 5177 Lincoln Ave #2 in Cypress" },
+    { caption: "Homework time", alt: "Students doing homework in the main study room" },
+    { caption: "One-on-one help", alt: "A teacher helping a student with math" },
+    { caption: "The piano room", alt: "The piano room where kids take lessons" },
+    { caption: "Hands-on science", alt: "Students doing a hands-on science activity" },
+    { caption: "Summer field trips", alt: "Study Plus students on a summer field trip" },
+  ] as GalleryItem[],
+};
 
 export const seo = {
   home: {

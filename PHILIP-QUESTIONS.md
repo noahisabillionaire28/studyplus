@@ -33,3 +33,14 @@ Ask in this order. The first part covers what we need to launch.
 ## Goals
 14. How many new students a month would make this a win for you?
 15. Are you open to running Google or Instagram ads once the site is live?
+
+## Gallery photos (for the "Inside Study Plus" section)
+Ask Philip for original, high-quality photos (phone photos are fine, landscape, good light):
+1. Front of the center / the sign on Lincoln Ave (this is the big photo)
+2. Main study room during homework time
+3. A teacher helping a student one-on-one
+4. The piano room
+5. A hands-on science activity
+6. A summer field trip
+Kids' faces only with written parent permission; otherwise backs of heads or hands at work.
+To add: put files in public/images/gallery/ and set `src`, `width`, `height` in `gallery` in content/site.ts.

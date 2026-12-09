@@ -3,6 +3,7 @@ import { Fraunces } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import ScrollTopOnReload from "@/components/ScrollTopOnReload";
 import { business, seo, siteUrl } from "@/content/site";
 import "./globals.css";
 
@@ -30,6 +31,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" data-scroll-behavior="smooth" className={fraunces.variable}>
       <body>
+        <ScrollTopOnReload />
         <Header />
         <main id="main">{children}</main>
         <Footer />

@@ -55,6 +55,7 @@ export default function Gallery() {
 
   // Keep the active thumbnail in view.
   useEffect(() => {
+    if (!dialog.current?.open) return;
     thumbs.current?.children[index]?.scrollIntoView({ block: "nearest", inline: "center", behavior: "smooth" });
   }, [index]);
 

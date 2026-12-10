@@ -119,13 +119,13 @@ export const announcements: Announcement[] = [
       ko: "20년 이상 경력의 선생님이 가르치는 어린이 피아노 레슨입니다. 수업은 스터디플러스에서 진행됩니다.",
     },
     facts: [
-      { label: { en: "Price", ko: "수강료" }, value: { en: "$200 per month", ko: "월 $200" } },
-      { label: { en: "Lessons", ko: "수업" }, value: { en: "3 a week, 30 minutes each", ko: "주 3회, 회당 30분" } },
-      { label: { en: "Schedule", ko: "시간" }, value: { en: "Monday–Thursday, 2–6 PM", ko: "월요일–목요일, 오후 2시–6시" } },
+      { label: { en: "Tuition", ko: "수강료" }, value: { en: "$200 / month", ko: "월 $200" } },
+      { label: { en: "Lessons", ko: "수업" }, value: { en: "Three 30-minute lessons per week", ko: "주 3회 (회당 30분)" } },
+      { label: { en: "Schedule", ko: "수업 시간" }, value: { en: "Monday – Thursday, 2:00 – 6:00 PM", ko: "월요일 – 목요일, 오후 2:00 – 6:00" } },
     ],
     note: {
-      en: "Discount for enrolled Study Plus students. Price subject to change.",
-      ko: "스터디플러스 등록 학생은 할인됩니다. 수강료는 변동될 수 있습니다.",
+      en: "Enrolled Study Plus students receive a discount. Tuition subject to change.",
+      ko: "스터디플러스 재원생은 할인 혜택이 있습니다. 수강료는 변동될 수 있습니다.",
     },
     images: [
       { src: "/images/announcements/piano-english.jpg", alt: "Kids Piano Lessons flyer in English: $200 per month, 3 lessons a week, Monday to Thursday 2 to 6 PM", caption: "English", width: 1200, height: 1200 },

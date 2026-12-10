@@ -102,9 +102,9 @@ export default function AnnouncementCard({ post }: { post: Announcement }) {
 
             <dl className="mt-6 divide-y divide-black/10 border-y border-black/10">
               {post.facts.map((f) => (
-                <div key={f.label.en} className="flex items-baseline justify-between gap-4 py-3">
+                <div key={f.label.en} className="flex flex-col gap-0.5 py-3 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
                   <dt className="text-sm text-ink/60">{f.label[lang]}</dt>
-                  <dd className="text-right font-semibold text-navy">{f.value[lang]}</dd>
+                  <dd className="font-semibold text-navy sm:text-right">{f.value[lang]}</dd>
                 </div>
               ))}
             </dl>

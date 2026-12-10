@@ -5,3 +5,6 @@ out
 *.tsbuildinfo
 next-env.d.ts
 .env*
+
+# Private client notes (not for the public repo)
+docs/Philip-Call-Script.pdf

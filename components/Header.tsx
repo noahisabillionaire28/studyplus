@@ -22,8 +22,8 @@ export default function Header() {
           />
           <span className="font-serif text-xl font-semibold md:text-2xl">Study Plus</span>
         </Link>
-        <nav aria-label="Main" className="hidden md:block">
-          <ul className="flex items-center gap-8 text-[15px] font-medium">
+        <nav aria-label="Main" className="hidden lg:block">
+          <ul className="flex items-center gap-7 whitespace-nowrap text-[15px] font-medium xl:gap-8">
             {nav.map((item) => (
               <li key={item.href}>
                 <Link href={item.href} className="py-2 transition-opacity hover:opacity-70">
@@ -33,7 +33,7 @@ export default function Header() {
             ))}
           </ul>
         </nav>
-        <Link href="/contact" className="btn-primary hidden min-h-11 px-5 py-2 md:inline-flex">
+        <Link href="/contact" className="btn-primary hidden min-h-11 px-5 py-2 lg:inline-flex">
           Contact Us
         </Link>
         <MobileMenu />

@@ -47,6 +47,7 @@ export const nav = [
   { label: "Services", href: "/#services" },
   { label: "Our Teachers", href: "/teachers" },
   { label: "FAQ", href: "/#faq" },
+  { label: "Announcements", href: "/announcements" },
 ];
 
 // Gallery: real photos of the Study Plus center. To add one, put the file in
@@ -83,7 +84,54 @@ export const seo = {
     description:
       "Contact Study Plus at 5177 Lincoln Ave #2, Cypress, CA 90630 or call (714) 699-1050. Open Monday–Friday 8:00 AM – 6:00 PM. Schedule a visit.",
   },
+  announcements: {
+    title: "Announcements | Kids Piano Lessons at Study Plus Cypress, CA",
+    description:
+      "News from Study Plus in Cypress, CA. Kids piano lessons: three 30-minute lessons a week, Monday–Thursday 2–6 PM, $200 per month. Discount for enrolled students.",
+  },
 };
+
+// Announcements page. Each post has flyer images and text in English and Korean.
+export type Lang = "en" | "ko";
+export type Announcement = {
+  id: string;
+  label: Record<Lang, string>;
+  title: Record<Lang, string>;
+  summary: Record<Lang, string>;
+  facts: { label: Record<Lang, string>; value: Record<Lang, string> }[];
+  note: Record<Lang, string>;
+  images: { src: string; alt: string; caption: string; width: number; height: number }[];
+};
+
+export const announcementsPage = {
+  h1: "Announcements",
+  intro: "News and new programs from Study Plus.",
+};
+
+export const announcements: Announcement[] = [
+  {
+    id: "kids-piano-lessons",
+    label: { en: "Now enrolling", ko: "지금 등록 중" },
+    title: { en: "Kids Piano Lessons", ko: "어린이 피아노 레슨" },
+    summary: {
+      en: "Private piano lessons for kids, taught by a teacher with over 20 years of experience. Lessons are right here at Study Plus.",
+      ko: "20년 이상 경력의 선생님이 가르치는 어린이 피아노 레슨입니다. 수업은 스터디플러스에서 진행됩니다.",
+    },
+    facts: [
+      { label: { en: "Price", ko: "수강료" }, value: { en: "$200 per month", ko: "월 $200" } },
+      { label: { en: "Lessons", ko: "수업" }, value: { en: "3 a week, 30 minutes each", ko: "주 3회, 회당 30분" } },
+      { label: { en: "Schedule", ko: "시간" }, value: { en: "Monday–Thursday, 2–6 PM", ko: "월요일–목요일, 오후 2시–6시" } },
+    ],
+    note: {
+      en: "Discount for enrolled Study Plus students. Price subject to change.",
+      ko: "스터디플러스 등록 학생은 할인됩니다. 수강료는 변동될 수 있습니다.",
+    },
+    images: [
+      { src: "/images/announcements/piano-english.jpg", alt: "Kids Piano Lessons flyer in English: $200 per month, 3 lessons a week, Monday to Thursday 2 to 6 PM", caption: "English", width: 1200, height: 1200 },
+      { src: "/images/announcements/piano-korean.jpg", alt: "Kids Piano Lessons flyer in Korean: $200 per month, 3 lessons a week, Monday to Thursday 2 to 6 PM", caption: "한국어", width: 1200, height: 1200 },
+    ],
+  },
+];
 
 export const hero = {
   // Screen readers and Google read the full h1; the page only shows "Cypress, CA".

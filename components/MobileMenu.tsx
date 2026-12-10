@@ -37,7 +37,7 @@ export default function MobileMenu() {
         aria-label="Open menu"
         aria-expanded={open}
         aria-controls="mobile-menu"
-        className="-mr-2 flex h-12 w-12 items-center justify-center md:hidden"
+        className="-mr-2 flex h-12 w-12 items-center justify-center lg:hidden"
       >
         <span aria-hidden="true" className="flex w-6 flex-col gap-1.5">
           <span className="h-0.5 w-full rounded bg-current" />
@@ -53,7 +53,7 @@ export default function MobileMenu() {
             role="dialog"
             aria-modal="true"
             aria-label="Menu"
-            className={`fixed inset-0 z-[60] flex flex-col bg-white text-navy transition-[opacity,visibility] duration-300 md:hidden ${
+            className={`fixed inset-0 z-[60] flex flex-col bg-white text-navy transition-[opacity,visibility] duration-300 lg:hidden ${
               open ? "visible opacity-100" : "invisible opacity-0"
             }`}
           >

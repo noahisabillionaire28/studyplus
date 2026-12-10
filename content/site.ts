@@ -43,11 +43,12 @@ export const business = {
 
 
 export const nav = [
-  { label: "Gallery", href: "/#gallery" },
+  // mobileOnly: shown in the mobile menu and footer, hidden from the desktop header.
+  { label: "Gallery", href: "/#gallery", mobileOnly: true },
   { label: "Services", href: "/#services" },
   { label: "Our Teachers", href: "/teachers" },
-  { label: "FAQ", href: "/#faq" },
   { label: "Announcements", href: "/announcements" },
+  { label: "FAQ", href: "/#faq" },
 ];
 
 // Gallery: real photos of the Study Plus center. To add one, put the file in

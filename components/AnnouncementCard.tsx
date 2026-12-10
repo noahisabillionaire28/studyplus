@@ -3,11 +3,11 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { business, type Announcement, type Lang } from "@/content/site";
+import { type Announcement, type Lang } from "@/content/site";
 
 const ui = {
-  en: { ask: "Ask About Piano", call: "Call", enlarge: "View larger" },
-  ko: { ask: "피아노 문의하기", call: "전화", enlarge: "크게 보기" },
+  en: { ask: "Ask About Piano", enlarge: "View larger" },
+  ko: { ask: "피아노 문의하기", enlarge: "크게 보기" },
 } as const;
 
 // One announcement: flyers (tap to enlarge) and text with an English / 한국어 switch.
@@ -112,10 +112,7 @@ export default function AnnouncementCard({ post }: { post: Announcement }) {
             <p className="mt-4 text-sm text-ink/60">{post.note[lang]}</p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row lg:mt-auto lg:pt-8">
-              <Link href="/contact" className="btn-primary flex-1">{t.ask}</Link>
-              <a href={business.phoneHref} className="btn flex-1 border border-black/15 text-navy hover:border-brand hover:text-brand">
-                {t.call} {business.phone}
-              </a>
+              <Link href="/contact" className="btn-primary w-full sm:w-auto sm:px-10">{t.ask}</Link>
             </div>
           </div>
         </div>

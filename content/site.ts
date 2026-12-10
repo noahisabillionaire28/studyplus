@@ -43,10 +43,9 @@ export const business = {
 
 
 export const nav = [
-  // mobileOnly: shown in the mobile menu and footer, hidden from the desktop header.
-  { label: "Gallery", href: "/#gallery", mobileOnly: true },
   { label: "Services", href: "/#services" },
   { label: "Our Teachers", href: "/teachers" },
+  { label: "Gallery", href: "/#gallery" },
   { label: "Announcements", href: "/announcements" },
   { label: "FAQ", href: "/#faq" },
 ];

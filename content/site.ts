@@ -86,7 +86,9 @@ export const seo = {
 };
 
 export const hero = {
-  h1: "After-School Program & Tutoring in Cypress, CA",
+  // Screen readers and Google read the full h1; the page only shows "Cypress, CA".
+  h1Hidden: "After-School Program & Tutoring in ",
+  h1: "Cypress, CA",
   tagline: "The World's Best After School Program",
   cta: "Schedule a Visit",
   imageAlt: "Classroom at Study Plus in Cypress, CA where K–12 students learn with a teacher",
